@@ -134,13 +134,32 @@ afbeelding en publiceer.
 Ga naar **Weergave \> Customizer \> Dwarsliggers**. Je ziet je
 wijzigingen direct in een voorbeeld; pas na **Publiceren** zijn ze live.
 
-- **Homepage: grote openingsfoto:** de grote foto bovenaan. Er staat
-  bewust geen tekst op, alleen een klein onderschrift (nu *Optocht
-  Langeveen 2024*). Kies een liggende foto van minstens 1920 pixels
-  breed, het liefst een groepsfoto of een optochtfoto. De twee knoppen
-  (Feestkalender en Foto's) staan in de rode balk onder de foto, naast
-  de eerstvolgende activiteit. Die activiteit komt vanzelf uit de
-  feestkalender.
+- **Homepage: openingsbeeld:** wat er bovenaan de homepage staat.
+  Bij *Wat staat er bovenaan de homepage?* kies je uit twee dingen:
+  - **Algemeen Dwarsliggers-beeld** (standaard): het logo met zes
+    foto's uit verschillende jaren van het fotoarchief. Elke foto heeft
+    een klein onderschrift met de naam van het album en linkt ernaar.
+    De foto's komen uit een vaste selectie van tien en wisselen elke
+    dag van plek. Je hoeft hier niets voor te doen.
+  - **Eigen foto:** één grote foto, zoals in versie 2.5. Kies onder
+    *Eigen foto* een liggende foto van minstens 1920 pixels breed, het
+    liefst een groepsfoto of een optochtfoto, en vul eventueel een klein
+    onderschrift in (bijvoorbeeld *Optocht Langeveen 2024*). Kies je geen
+    foto, dan staat de groepsfoto bij de wagen (Optocht Langeveen 2024).
+
+  Wisselen gaat zo:
+  1. Ga naar **Weergave \> Customizer \> Dwarsliggers \> Homepage:
+     openingsbeeld**.
+  2. Kies *Algemeen Dwarsliggers-beeld* of *Eigen foto*. Het voorbeeld
+     rechts past zich meteen aan.
+  3. Klik op **Publiceren**.
+
+  Terugwisselen kan altijd; de gekozen eigen foto en het onderschrift
+  blijven bewaard. De knoppen (Feestkalender, Foto's en Ledenportaal)
+  staan bij allebei in de rode balk eronder, naast de eerstvolgende
+  activiteit. Die activiteit komt vanzelf uit de feestkalender. Vanaf de
+  bekendmaking van de nieuwe hoogheden staat hun foto bovenaan, wat je
+  hier ook kiest (zie hieronder).
 - **Homepage: nieuwe hoogheden groot bovenaan:** voor de bekendmaking
   op zaterdag 9 januari 2027.
   1. Kies een grote, liggende *foto van de hoogheden*.
@@ -150,9 +169,10 @@ wijzigingen direct in een voorbeeld; pas na **Publiceren** zijn ze live.
      in.
   4. Klik op **Publiceren**.
 
-  Vanaf die datum vervangt de foto van de hoogheden de openingsfoto.
-  Je kunt alles dus de dag ervoor al klaarzetten; vóór die datum ziet
-  niemand het. Zonder foto blijft de gewone openingsfoto staan.
+  Vanaf die datum vervangt de foto van de hoogheden het openingsbeeld,
+  of je nu het algemene beeld of een eigen foto hebt gekozen. Je kunt
+  alles dus de dag ervoor al klaarzetten; vóór die datum ziet niemand
+  het. Zonder foto blijft het gewone openingsbeeld staan.
 - **Homepage: blok met de hoogheden:** het blok onder de feestkalender.
   Nu staan daar King Sepp en Admiraal Stef met hun affiche, en de
   datum van de bekendmaking. Zodra de nieuwe hoogheden groot bovenaan
