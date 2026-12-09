@@ -1,9 +1,5 @@
 {
   "$schema": "https://playground.wordpress.net/blueprint-schema.json",
-  "meta": {
-    "title": "JCV De Dwarsliggers – thema",
-    "description": "Het thema uit GitHub (branch main) met testinhoud en tien foto's uit het fotoarchief."
-  },
   "landingPage": "/",
   "preferredVersions": {
     "php": "8.3",
