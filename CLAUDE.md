@@ -1,7 +1,7 @@
 # JCV De Dwarsliggers – websitethema (overdracht voor Claude Code)
 
 Dit is het WordPress-maatwerkthema voor JCV De Dwarsliggers uit Deurningen (carnavalsvereniging, sinds 1998), voor https://jcvdedwarsliggers.nl/.
-Het thema is gebouwd met Claude (versies 2.0 t/m 2.6) en staat nu op versie **2.6.0**. Werk vanaf hier verder. Begin niet opnieuw.
+Het thema is gebouwd met Claude (versies 2.0 t/m 2.6) en staat nu op versie **2.6.1**. Werk vanaf hier verder. Begin niet opnieuw.
 
 Communiceer in het **Nederlands**. Gebruik in lijsten streepjes (-) en geen ronde opsommingstekens.
 

@@ -14,7 +14,21 @@ Versie 2.2 · 3 december 2026
 
 **Het fotoarchief is compleet.** Alle 2.484 foto's uit alle 32 albums zijn opgehaald, gecontroleerd (geen enkel kapot bestand) en staan in de preview. Per album is het aantal overal gelijk: op de oude site, in de lijst, op schijf en in de preview. Op de echte site toont het thema dezelfde foto's rechtstreeks uit NextGEN.
 
-## Hoe is het fotoarchief opgehaald?
+## Aanvulling 9 december 2026: Gala foto's 2026
+
+Op de oude site is een nieuw album bijgekomen:
+
+| Album | Datum | Map | NextGEN-galerij | Foto's op de oude site |
+|---|---|---|---|---|
+| Gala foto's 2026 | 20 november 2026 | `gala-fotos-2026` | 35 | **318** |
+
+- Daarmee staan er op de oude site **33 albums** met **2.802 foto's**.
+- Het album staat in `fotoarchief-manifest.json` (318 bestandsnamen, in de volgorde van NextGEN) en in de controletabel van de overnametool (versie 2.6.1).
+- De oude link `/fotoalbum/?album=all&gallery=35` stuurt door naar `/fotoalbum/gala-fotos-2026/`.
+- Het thema toont de foto's op de echte site rechtstreeks uit NextGEN. Ze hoeven dus niet gekopieerd te worden. Na de installatie maakt *Gereedschap > Dwarsliggers-overname > Stap 2* het album aan.
+- De 318 foto's zijn niet allemaal gedownload, alleen 9 als steekproef voor de lokale test en de Playground-link. De tabellen hieronder zijn de stand van 3 december 2026.
+
+
 
 1. **Toegang.** Het bestuur heeft het domein `jcvdedwarsliggers.nl` toegevoegd aan de toegestane websites van de werkomgeving (instellingen van Claude). Er is niets veranderd aan de website, de hosting of de firewall, en er is nergens ingelogd.
 2. **Albums uitlezen.** De 32 openbare albumpagina's (`/fotoalbum/?album=all&gallery=3` t/m `34`) zijn opgehaald, met 8 seconden pauze ertussen. Elke pagina toont alle foto's van dat album. Daaruit volgt per album de lijst met bestandsnamen, in de volgorde van NextGEN. Die lijst staat in `fotoarchief-manifest.json`.

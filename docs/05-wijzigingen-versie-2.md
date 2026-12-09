@@ -1,5 +1,20 @@
 # Wijzigingen in versie 2.0 tot en met 2.6
 
+## Versie 2.6.1 · 9 december 2026: album Gala foto's 2026
+
+- Op de oude site staat een nieuw album: **Gala foto's 2026** (20 november 2026, 318 foto's, NextGEN-galerij 35).
+- Het album staat nu in de gegevens van de overnametool. Daardoor krijgt het de juiste titel (op de oude site staat de titel met een losse backslash opgeslagen: "Gala foto\\'s 2026"), de datum van de oude site, de categorie Gala en het aantal foto's voor de controletabel.
+- De oude link `/fotoalbum/?album=all&gallery=35` stuurt door naar `/fotoalbum/gala-fotos-2026/`. Dat werkte al voor elke galerij.
+- Het album komt als nieuwste bovenaan in het fotoarchief en bij "Laatste albums" op de homepage.
+- Het fotoarchief-manifest en document 06 zijn aangevuld: nu 33 albums en 2.802 foto's.
+- In de beheerhandleiding (document 02, paragraaf 3b) staat nu hoe een nieuw NextGEN-album in het fotoarchief komt: *Gereedschap > Dwarsliggers-overname > Stap 2*.
+- De Playground-link toont nu ook een paar foto's uit dit album.
+
+Themaversie: 2.6.1.
+
+---
+
+
 ## Versie 2.6 · 9 december 2026: een algemeen Dwarsliggers-beeld bovenaan
 
 Aanleiding: feedback dat bovenaan de homepage niet één foto van één moment moet staan, maar iets algemeens van de Dwarsliggers.

@@ -8,7 +8,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'DW_VERSION', '2.6.0' );
+define( 'DW_VERSION', '2.6.1' );
 define( 'DW_DIR', get_template_directory() );
 define( 'DW_URI', get_template_directory_uri() );
 
