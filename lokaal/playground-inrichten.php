@@ -2,7 +2,7 @@
 /**
  * Richt een lege WordPress (Playground) in voor het bekijken van het thema:
  * testinhoud uit de overnametool, en een klein stukje NextGEN-fotoarchief met de tien foto's
- * uit lokaal/playground-fotos (die eerst naar wp-content/gallery/ zijn geschreven).
+ * (plus een paar uit Gala foto's 2026) uit lokaal/playground-fotos (die eerst naar wp-content/gallery/ zijn geschreven).
  * Wordt in de blueprint lokaal/playground.json als runPHP-stap uitgevoerd.
  * Alleen voor de test: dit bestand gaat niet mee in de themazip.
  */
@@ -38,6 +38,7 @@ $galerijen = array(
 	30 => 'gala',
 	31 => 'gala-2022',
 	33 => 'optocht-langeveen-2024',
+	35 => 'gala-fotos-2026',
 );
 foreach ( $galerijen as $gid => $map ) {
 	$dir = ABSPATH . "wp-content/gallery/$map/";
