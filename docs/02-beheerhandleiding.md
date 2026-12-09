@@ -64,10 +64,10 @@ versies voor snelle weergave en bewaart het origineel.
 **Privacy:** vraagt iemand om een foto te verwijderen, open dan het
 album, klik op *Foto's toevoegen of wijzigen*, haal de foto uit de
 selectie en klik op *Bijwerken*. Verwijder hem daarna ook uit *Media*.
-Voor foto's uit de oude albums (2011–2024): ga naar *Galerij* (NextGEN)
+Voor foto's uit de oude albums (2011–2026): ga naar *Galerij* (NextGEN)
 en verwijder de foto daar.
 
-## 3b. Foto's in de oude albums (2011–2024)
+## 3b. Foto's in de oude albums (2011–2026)
 
 Is een oud album nog niet compleet overgezet, dan toont de albumpagina
 een rood blok "De rest ligt nog even dwars" met het aantal foto's dat
@@ -81,6 +81,12 @@ staan. Wil je daar foto's aan toevoegen of uit verwijderen, doe dat via
 binnen een paar uur vanzelf (of direct na opslaan van het album in
 *Fotoalbums*). Onder *Gereedschap \> Dwarsliggers-overname* zie je per
 album hoeveel foto's er zijn en of er bestanden ontbreken.
+
+Is er in NextGEN een **nieuw album** bijgekomen (zoals *Gala foto's
+2026*)? Ga dan naar *Gereedschap \> Dwarsliggers-overname* en klik bij
+*Stap 2* op **Fotoalbums overnemen**. Het nieuwe album verschijnt dan in
+het fotoarchief; albums die er al stonden, worden overgeslagen. Draai
+daarna eventueel *Stap 3* voor de webversies van de nieuwe foto's.
 
 ## 4. Nieuws plaatsen
 
