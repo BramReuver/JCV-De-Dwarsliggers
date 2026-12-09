@@ -334,3 +334,72 @@ function dw_mozaiek_fotos( $aantal = 7 ) {
 	}
 	return $uit;
 }
+
+/**
+ * Foto's voor het algemene openingsbeeld bovenaan de homepage (v2.6): een vaste selectie uit
+ * verschillende jaren van het eigen fotoarchief in NextGEN (galerij-ID en bestandsnaam).
+ * Titel, jaar en link komen uit het album zelf. Alleen foto's die op de server staan tellen mee.
+ * De volgorde wisselt per dag. Zijn het er te weinig, dan vult het thema aan met liggende foto's
+ * uit andere albums.
+ * Geeft array( url, srcset, alt, label, link ).
+ */
+function dw_opening_fotos( $aantal = 6 ) {
+	$selectie = array(
+		array( 29, 'dwarsliggers_170219_001.jpg' ),        // Optocht Albergen 2017
+		array( 8, 'img_9834.jpg' ),                        // Receptie/Albergen 2013
+		array( 19, 'Qlickfotografie_150208_059.jpg' ),     // Albergen 2015
+		array( 31, 'dwarsliggersdoek-1.jpg' ),             // Gala achterwand 2022
+		array( 23, 'wiebenieuwenhuis_160109_001.jpg' ),    // Gevelversiering 2016
+		array( 33, 'dsc_0063.jpg' ),                       // Optocht Langeveen 2024
+		array( 21, 'Qlickfotografie_150214_013.jpg' ),     // Deurningen 2015
+		array( 30, 'wiebenieuwenhuis_171229_009.jpg' ),    // Gala 2017
+		array( 24, 'wiebenieuwenhuis_160131_025.jpg' ),    // Receptie & Albergen 2016
+		array( 22, 'wiebenieuwenhuis_160108_027.jpg' ),    // Opkomst 2016
+	);
+	$selectie = apply_filters( 'dw_opening_selectie', $selectie );
+
+	$uit = array();
+	if ( dw_ngg_beschikbaar() ) {
+		foreach ( $selectie as $s ) {
+			$gal = dw_ngg_galerij( $s[0] );
+			if ( ! $gal ) {
+				continue;
+			}
+			$rel = dw_ngg_pad( $gal ) . $s[1];
+			if ( ! file_exists( ABSPATH . $rel ) ) {
+				continue;
+			}
+			$album = get_posts( array( 'post_type' => 'album', 'posts_per_page' => 1, 'meta_key' => 'dw_ngg_gid', 'meta_value' => (string) $s[0], 'fields' => 'ids' ) );
+			if ( ! $album ) {
+				continue;
+			}
+			$titel = get_the_title( $album[0] );
+			$jaar  = dw_album_jaar( $album[0] );
+			$label = preg_match( '/(19|20)\d{2}/', $titel ) ? $titel : trim( $titel . ' ' . $jaar );
+			$uit[] = array(
+				'url'    => dw_foto_url( $rel, 960 ),
+				'srcset' => dw_foto_url( $rel, 960 ) . ' 960w, ' . dw_foto_url( $rel, 1600 ) . ' 1600w',
+				'alt'    => 'De Dwarsliggers, ' . $label,
+				'label'  => $label,
+				'link'   => get_permalink( $album[0] ),
+			);
+		}
+	}
+	mt_srand( crc32( 'opening' . wp_date( 'Y-m-d' ) ) );
+	shuffle( $uit );
+	mt_srand();
+	$uit = array_slice( $uit, 0, $aantal );
+
+	// Aanvullen met liggende foto's uit het archief (zelfde keuze als "Weet je nog?", zonder dubbele).
+	if ( count( $uit ) < $aantal ) {
+		$al = wp_list_pluck( $uit, 'url' );
+		foreach ( dw_archief_fotos( $aantal * 2, 0 ) as $f ) {
+			if ( count( $uit ) >= $aantal || in_array( $f['url'], $al, true ) ) {
+				continue;
+			}
+			$label = preg_match( '/(19|20)\d{2}/', $f['titel'] ) ? $f['titel'] : trim( $f['titel'] . ' ' . $f['jaar'] );
+			$uit[] = array( 'url' => $f['url'], 'srcset' => '', 'alt' => $f['alt'], 'label' => $label, 'link' => $f['link'] );
+		}
+	}
+	return $uit;
+}

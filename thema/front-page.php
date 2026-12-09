@@ -1,7 +1,7 @@
 <?php
 /**
- * Homepage – versie 2.5, gericht op leden en oud-leden.
- * Ritme: grote foto (of de hoogheden) > balk met eerstvolgende activiteit > feestkalender >
+ * Homepage – versie 2.6, gericht op leden en oud-leden.
+ * Ritme: algemeen Dwarsliggers-beeld of eigen foto (of de hoogheden) > balk met eerstvolgende activiteit > feestkalender >
  * hoogheden > "Weet je nog?" uit het archief > aftellen > laatste albums > nieuws >
  * Gouden Dwarsbalk > Instagram > sponsoren > Vrienden.
  */
@@ -30,6 +30,15 @@ $hoog_blok  = dw_opt( 'hoogheden_aan' ) && $hoog_namen && ! $hh;
 $beeld      = $hh ? $hh['beeld'] : $hero;
 $onderschrift = $hh ? '' : trim( (string) dw_opt( 'hero_onderschrift' ) );
 ?>
+<?php
+// v2.6: standaard een algemeen Dwarsliggers-beeld (logo met een collage uit het fotoarchief).
+// Bij "Eigen foto" in de Customizer, of als er te weinig archieffoto's zijn, staat de openingsfoto
+// zoals in v2.5. Vanaf de bekendmaking nemen de nieuwe hoogheden de plek altijd over.
+$opening_fotos = ( ! $hh && 'foto' !== dw_opt( 'opening_stijl' ) ) ? dw_opening_fotos( 6 ) : array();
+if ( count( $opening_fotos ) >= 3 ) :
+	get_template_part( 'template-parts/opening-algemeen', null, array( 'fotos' => $opening_fotos ) );
+else :
+?>
 <section class="hero hero--foto<?php echo $hh ? ' hero--hoogheden' : ''; ?>" aria-labelledby="hero-titel">
 	<div class="hero__beeld">
 		<img src="<?php echo esc_url( $beeld['src'] ); ?>"<?php echo $beeld['srcset'] ? ' srcset="' . esc_attr( $beeld['srcset'] ) . '" sizes="100vw"' : ''; ?> alt="<?php echo esc_attr( $beeld['alt'] ); ?>" fetchpriority="high" decoding="async">
@@ -46,6 +55,7 @@ $onderschrift = $hh ? '' : trim( (string) dw_opt( 'hero_onderschrift' ) );
 		<?php endif; ?>
 	</div>
 </section>
+<?php endif; ?>
 
 <section class="startbalk" aria-label="Eerstvolgende activiteit en snel naar">
 	<div class="wrap startbalk__raster">
