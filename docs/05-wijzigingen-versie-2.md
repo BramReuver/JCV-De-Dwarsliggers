@@ -1,4 +1,33 @@
-# Wijzigingen in versie 2.0 tot en met 2.5
+# Wijzigingen in versie 2.0 tot en met 2.6
+
+## Versie 2.6 · 9 december 2026: een algemeen Dwarsliggers-beeld bovenaan
+
+Aanleiding: feedback dat bovenaan de homepage niet één foto van één moment moet staan, maar iets algemeens van de Dwarsliggers.
+
+**Openingsbeeld op de homepage**
+- Standaard staat bovenaan nu het *algemene Dwarsliggers-beeld*: het logo in een rood vak, met een collage van zes foto's uit verschillende jaren van het eigen fotoarchief (2013 tot 2024: optochten, recepties, opkomst, gala, gevelversiering).
+- De foto's komen uit een vaste selectie van tien foto's in NextGEN. Elke dag staan ze in een andere volgorde, dus er staat steeds een andere foto groot.
+- Elke foto heeft een klein onderschrift met de naam van het album (en het jaar, als dat niet in de naam staat) en linkt naar dat album. Titel en jaar komen uit het album zelf.
+- Er staat geen slogan of andere tekst bij. De dwarsband, de witte balk en "Wij liggen liever dwars" blijven weg.
+- Alleen echte foto's van de vereniging uit het eigen archief. Geen stockfoto's, geen AI-beelden en niets van andere verenigingen. De foto's staan niet in het thema; het thema leest ze van de server, net als "Weet je nog?".
+- Ontbreken er foto's in de selectie, dan vult het thema aan met liggende foto's uit andere albums. Zijn er minder dan drie archieffoto's (bijvoorbeeld zonder NextGEN), dan staat de openingsfoto zoals in versie 2.5.
+- Op de tablet staan het logo en vier foto's, op mobiel het logo, één grote foto en twee kleine. Met "minder beweging" aan blijven de foto's stil.
+
+**Kiezen in de Customizer**
+- Het onderdeel *Homepage: grote openingsfoto* heet nu *Homepage: openingsbeeld*.
+- Nieuw: *Wat staat er bovenaan de homepage?* met de keuze *Algemeen Dwarsliggers-beeld* (standaard) of *Eigen foto*. Met *Eigen foto* staat de openingsfoto met het kleine onderschrift er weer zoals in versie 2.5. Zie document 02.
+
+**Ongewijzigd**
+- Vanaf de bekendmaking op 9 januari 2027 neemt de foto van de nieuwe hoogheden de plek bovenaan over, bij allebei de keuzes.
+- De rode balk met de eerstvolgende activiteit en de knoppen Feestkalender, Foto's en Ledenportaal.
+- De rest van de homepage, de andere pagina's, het fotoarchief, de formulieren en het ledenportaal.
+
+**Gekozen uit drie varianten:** A (logo en liggende boom op rood, zonder foto's), B (collage uit het archief) en C (foto's als schuine latten). Het bestuur koos B.
+
+Themaversie: 2.6.0.
+
+---
+
 
 ## Versie 2.5 · 4 december 2026: de foto centraal, gericht op leden
 

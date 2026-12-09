@@ -1,5 +1,7 @@
 # Creatief concept en huisstijl, versie 2.0
 
+> **Bijgewerkt voor versie 2.6:** bovenaan de homepage staat standaard een algemeen Dwarsliggers-beeld: het logo met een collage van zes foto's uit verschillende jaren van het eigen archief, zonder tekst. In de Customizer kan het bestuur terug naar één eigen foto.
+>
 > **Bijgewerkt voor versie 2.5:** de homepage draait om de foto, de hoogheden, de feestkalender en herinneringen uit het fotoarchief. Minder introductie, minder knoppen die iets willen verkopen.
 >
 > **Bijgewerkt voor versie 2.4:** het eigenwijze karakter zit nu vooral in de vormgeving, de foto's en de Gouden Dwarsbalk, niet in een woordgrap in elke tekst. Geforceerde woordgrappen zijn weg (zie de tabel). De feestkalender is ongewijzigd.
@@ -65,7 +67,7 @@ Waar de site zegt wat de vereniging anders doet, gebruikt hij alleen feiten die 
 | ~~Openingsfoto, titel~~ | ~~Wij liggen liever dwars.~~ | **Verwijderd in 2.1.** De plek is nu voor de hoogheden. |
 | ~~Openingsfoto, ondertitel~~ | ~~Carnaval, maar dan nét anders. …~~ | **Verwijderd in 2.1** |
 | ~~Dwarsband~~ | ~~Lekker dwars · Sinds 1998 · …~~ | **Verwijderd in 2.1** (standaard leeg, dus uit) |
-| Homepage, openingsfoto | Geen tekst, alleen een klein onderschrift (*Optocht Langeveen 2024*). Vanaf de bekendmaking: de nieuwe hoogheden met namen en titels. | Customizer > Homepage: grote openingsfoto / nieuwe hoogheden |
+| Homepage, openingsbeeld | Geen tekst. Standaard het logo met een collage uit het archief, met alleen de albumnamen als klein onderschrift (v2.6). Bij *Eigen foto*: een klein onderschrift (*Optocht Langeveen 2024*). Vanaf de bekendmaking: de nieuwe hoogheden met namen en titels. | Customizer > Homepage: openingsbeeld / nieuwe hoogheden |
 | Homepage, rode balk onder de foto | *Eerstvolgende activiteit* + knoppen Feestkalender, Foto's, Ledenportaal | Automatisch uit de feestkalender |
 | Homepage, rood blok | **Weet je nog?**, met *Elke dag twee andere foto's uit de carnavalsjaren sinds 2011.* (eerder "Voor leden en oud-leden", "Dwars sinds 1998" en "JCV De Dwarsliggers") | Customizer > Onderdelen |
 | Homepage, Vrienden | *24 Vrienden steunen de club, al vanaf € 5 per jaar.* (was "Word vriend van de Dwarsliggers" met een langere wervende tekst) | Thema (front-page.php) |
