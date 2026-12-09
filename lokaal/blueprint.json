@@ -1,0 +1,11 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "login": true,
+  "steps": [
+    { "step": "setSiteOptions", "options": { "blogname": "JCV De Dwarsliggers", "timezone_string": "Europe/Amsterdam", "permalink_structure": "/%postname%/" } },
+    { "step": "activateTheme", "themeFolderName": "jcv-dwarsliggers-2027" },
+    { "step": "runPHP", "code": "<?php require '/wordpress/wp-load.php'; require_once ABSPATH . 'wp-admin/includes/admin.php'; wp_set_current_user( 1 ); foreach ( array( 'hello-world', 'sample-page' ) as $slug ) { $p = get_page_by_path( $slug, OBJECT, array( 'post', 'page' ) ); if ( $p ) { wp_delete_post( $p->ID, true ); } } if ( function_exists( 'dw_import_inhoud' ) ) { dw_import_inhoud(); } flush_rewrite_rules( false );" }
+  ]
+}
