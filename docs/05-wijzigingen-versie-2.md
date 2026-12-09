@@ -1,0 +1,238 @@
+# Wijzigingen in versie 2.0 tot en met 2.5
+
+## Versie 2.5 · 4 december 2026: de foto centraal, gericht op leden
+
+**Hero op de homepage**
+- Weg zijn:
+  - het witte balkje "JCV De Dwarsliggers · Deurningen · sinds 1998";
+  - de grote namen van de hoogheden in de hero.
+- De titel, de introductietekst en de schuine balk waren al weg sinds versie 2.1.
+- De rode overlay is vervangen door een lichte, donkere verloop onderaan. De foto zelf is nu goed te zien.
+- Er staat alleen een klein onderschrift bij de foto: *Optocht Langeveen 2024*.
+- Nieuw: *Nieuwe hoogheden groot bovenaan*. Het bestuur kiest een foto, een kop en de namen met titels, en een datum (standaard 9 januari 2027).
+  - Vanaf die datum toont de homepage vanzelf de foto van de hoogheden.
+  - Daarom kan het de dag ervoor al worden klaargezet.
+  - Zonder foto blijft de gewone openingsfoto staan.
+- De knoppen naar de feestkalender en het fotoarchief staan nu in een rode balk direct onder de foto. Daar staan ook de eerstvolgende activiteit en een knop naar het ledenportaal.
+
+**Hoogheden**
+- King Sepp en Admiraal Stef staan nu in een eigen blok onder de feestkalender, met hun affiche en de datum van de bekendmaking.
+- Zodra de nieuwe hoogheden groot bovenaan staan, verdwijnt dit blok vanzelf.
+
+**Feestkalender**
+- De 20 activiteiten van de jaarplanning stonden er al in; ze zijn opnieuw nagekeken tegen de afbeelding.
+- De bekendmaking van de nieuwe hoogheden is toegevoegd op zaterdag 9 januari 2027.
+- Op de jaarplanning staan geen tijden of locaties, dus die zijn ook niet ingevuld. Ze kunnen per activiteit worden toegevoegd.
+- Al aanwezig en gecontroleerd:
+  - de kalender staat op datum;
+  - afgelopen activiteiten gaan vanzelf naar het archief (nu het Opbokbal en Gala JCV);
+  - de eerstvolgende activiteiten verschijnen vanzelf op de homepage.
+- De pagina zelf is verder ongewijzigd.
+
+**Meer voor leden, minder introductie**
+- Het rode blok heet nu *Weet je nog?*. Het toont elke dag twee andere foto's uit oudere albums, met een link naar het album.
+- De knop "Over de vereniging" is weg.
+- De vier snelkoppelingen zijn nu Feestkalender, Foto's, Gouden Dwarsbalk en Ledenportaal (in plaats van "Vriend worden"), met kortere teksten.
+- De knop "Ook sponsor worden?" onder de sponsoren op de homepage is weg; die staat alleen nog op de sponsorpagina.
+- Het blok over de Vrienden is kort en rustig: één zin en een link.
+
+Overige pagina's, het fotoarchief, de formulieren en het ledenportaal zijn ongewijzigd. Themaversie: 2.5.0.
+
+---
+
+
+## Versie 2.4 · 3 december 2026: verfijning na feedback
+
+**Footer**
+- De zin "Helemaal onderaan? Wij liggen hier ook. Lekker dwars." is weg, net als het grote woord "Lekker dwars" onderaan.
+- De slogan bij het logo is nu "Carnaval sinds 1998".
+- De rode vormgeving, de navigatie en het liggende boompje blijven.
+
+**Sponsoren**
+- De titel "Samen dwarsliggen?" is nu "Sponsor worden?", met een kortere, gewone tekst eronder.
+- Sponsortegels kunnen nu een officieel logo tonen:
+  - logo's en namen staan in hetzelfde raster, even groot;
+  - witte logo's komen op een zwarte tegel;
+  - in het beheer is daar een vinkje voor.
+- Vier logo's zijn overgenomen van de eigen website van het bedrijf: AgriTeam Makelaars, Autobedrijf Maathuis, Burink Constructie Adviesbureau en Drost Letselschade. Ook de websites van deze vier staan erbij.
+- Bij de overige 45 sponsoren staat nog de naam. Bij Rabobank en Rösler staat het logo op hun eigen site alleen in het wit over een foto. Bij de andere 43 gaat het vaak om kleine, lokale bedrijven waarvan niet met zekerheid vast te stellen was welke website de juiste is. Advies: vraag de sponsoren om hun logo (zie document 04).
+
+**Over ons**
+- De teksten zijn herschreven in gewone, informele taal, zonder slogans en woordgrappen.
+- Het blok heet nu *Ons carnavalsjaar*. Het vertelt wat er in een seizoen gebeurt, met alleen activiteiten die in de jaarplanning staan.
+- De opmaak van de drie blokken was in versie 2 weggevallen. Die is hersteld.
+
+**Tijdlijn gecontroleerd**
+- Alle albumtitels en datums zijn opnieuw vergeleken met de huidige website. Ze komen overeen, ook *Optocht Langeveen 2024* (3 februari 2024 op de oude site, en de foto's laten de Dwarsliggers zien).
+- Wat niet klopte:
+  - De zin "Met onze wagen trekken we door de optochten, van Deurningen tot Albergen en Langeveen" was een eigen samenvatting en geen bevestigde informatie. Die zin is weg.
+  - Drie albums hebben op de oude site geen datum: *Gala sfeerfoto's 2022*, *Gala achterwand 2022* en *Deurningen 2014*. De overnametool had daar "1 januari" van gemaakt, en die datum stond ook op de albumpagina's. Nu tonen we bij deze albums alleen het jaartal.
+- De tijdlijn toont per jaar de Dwarsbalk-winnaar en de albums, met de datum van de oude site erbij. Er staan geen verbanden meer in die niet vaststaan. Bij 1998 staat alleen "Oprichting van JCV De Dwarsliggers in Deurningen".
+
+**Minder woordgrappen**
+- Weg of gewoner gemaakt:
+  - "Geen vraag is ons te dwars" (contactformulier);
+  - "Dwarsliggen mag, meedenken ook" en "Serieus bezig met niet al te serieus zijn" (bestuur);
+  - "De rest ligt nog even dwars" (album);
+  - "Dwars sinds 1998" (homepage);
+  - "Niet meer actief, wel nog dwars?" (homepage).
+- De Gouden Dwarsbalk houdt zijn knipoog, omdat die bij de prijs hoort. Ook de 404-pagina houdt zijn knipoog.
+
+**Ongewijzigd:** de feestkalender, het fotoarchief en alle andere functies. Themaversie: 2.4.0.
+
+---
+
+
+## Versie 2.3 · 3 december 2026: Gouden Dwarsbalk en doelgroep
+
+**Gouden Dwarsbalk: geen eerbetoon, maar een knipoog**
+- De Dwarsbalk wordt niet meer gepresenteerd als "de Oscar van Deurningen" of als beloning "in positieve zin". Hij gaat naar wie de Dwarsliggers het afgelopen jaar het meest heeft dwarsgelegen: lastig, irritant of bijzonder eigenwijs.
+- De nieuwe introtekst gebruikt de echte verhalen van eerdere winnaars als voorbeeld: het parkeerincident (1999), de foto van de prins met de tekst van de oud-prins in de krant (2007) en het hele carnaval dwars op bed na een operatie (2005). Dat hij soms een bedankje was, staat er ook eerlijk in.
+- Woordkeuze:
+  - "Draag iemand voor" is nu "Iemand aangeven";
+  - het formulier heet "Aangifte Gouden Dwarsbalk", met de vragen *Wie geef je aan?* en *Wat heeft hij of zij uitgespookt?*;
+  - het label bij de winnaar is "Lag in 2026 het meest dwars";
+  - de kop boven de lijst is "Wie er dwars lag sinds 1998".
+- Vormgeving:
+  - de glimmende glans over de gouden balk (die naar een trofee neigde) is weg;
+  - er staat een schuine stempel "Officieel dwars" bij de winnaar, op de Dwarsbalk-pagina en op de homepage.
+- De redenen per winnaar zijn ongewijzigd: dat zijn de teksten van de huidige website.
+- Ook aangepast: de homepage-sectie, de snelkoppeling, het blok op Over ons en de zoekmachinetekst.
+- Op de echte site vervangt de overnametool de oude introtekst automatisch. Een tekst die het bestuur zelf al heeft aangepast, laat de tool staan.
+
+**Doelgroep niet meer letterlijk benoemd**
+- Het rode blok op de homepage heet niet meer "Voor leden en oud-leden", maar "Dwars sinds 1998". De tekst eronder somt op wat er te vinden is: de feestkalender, de foto's, de Gouden Dwarsbalk en het ledenportaal.
+- De snelkoppeling "Oud-lid?" heet nu "Vriend worden": *Niet meer actief, wel nog dwars?*
+- De pagina Over ons gebruikte dezelfde tekst als introductie ("alles voor leden en oud-leden op één plek"). Die pagina heeft nu weer een eigen introductie over de vereniging.
+- De opbouw blijft gericht op leden en oud-leden: de feestkalender, de foto's en het ledenportaal staan voorop.
+
+Overige vormgeving en functies zijn ongewijzigd. Themaversie: 2.3.0.
+
+---
+
+
+## Versie 2.2 · 3 december 2026: het volledige fotoarchief
+
+- **Alle 2.484 foto's uit alle 32 albums staan in de preview.** Dat zijn de echte bestanden van de huidige website, lokaal opgeslagen, dus de preview hangt niet meer af van de oude site. Er zijn geen tijdelijke tegels of losse voorbeeldfoto's meer. Per album is gecontroleerd of het aantal klopt met de oude site (document 06).
+- **Zo is het opgehaald:** het bestuur heeft het domein jcvdedwarsliggers.nl toegestaan in de werkomgeving. Daarna zijn de openbare albumpagina's en foto's rustig opgehaald, met maximaal 2 foto's per seconde. De firewall heeft geen enkele keer geblokkeerd, en aan de website zelf is niets veranderd.
+- **Snel, ook bij honderden foto's:**
+  - De preview laadt de foto's in gebundelde fotovellen (overzichtsfoto's per 96, grote foto's per 9, maximaal 1200 px), pas als je erheen scrolt of een foto opent. Zo past de preview binnen de grens van 512 bestanden en 256 MB.
+  - Op de echte site laadt het thema 40 foto's tegelijk, met lazy loading en kleine WebP-versies. Dat zat er al in en is onveranderd.
+- **Thema:** een kleine aansluiting in `main.js` laat de preview foto's uit de pakketten halen. Op de echte site doet die aansluiting niets. De vormgeving en alle andere functies zijn onveranderd. Themaversie: 2.2.0.
+- **Back-up:** de gedownloade originelen en de lijst per album (`fotoarchief-manifest.json`) zijn ook een volledige kopie van het fotoarchief. De lijst zit in het pakket; de foto's zelf staan niet in de zip, omdat het enkele gigabytes zijn.
+
+---
+
+
+## Versie 2.1 · 2 december 2026: na de eerste feedback
+
+Aanleiding: de site is vooral voor **leden en oud-leden**, de grote titel voelde te veel als "AI" en de schuine band als "cringe".
+
+- **Openingsfoto zonder titel.** "Wij liggen liever dwars." en de ondertitel zijn weg. Op de foto staan nu alleen de naam van de vereniging, de knoppen *Feestkalender* en *Foto's*, en de eerstvolgende activiteit.
+- **De hoogheden op de openingsfoto.** Nu staan daar de hoogheden van 2026, **King Sepp en Admiraal Stef**: hun namen groot en hun poster staand ernaast. Na het aftreden en de bekendmaking van de nieuwe hoogheden vul je in de Customizer (*Homepage: hoogheden*) de nieuwe kop, namen en poster in. De overnametool zet King Sepp en Admiraal Stef op de echte site meteen klaar (alleen als daar nog niets is ingevuld).
+- **De schuine band met lopende tekst is weg**, onder de openingsfoto en in de footer. Hij staat standaard uit; wie hem terug wil, vult in de Customizer teksten in.
+- **Het liggende boompje met tekstballon** op de openingsfoto is weg. In de footer, bij lege albums en op de 404-pagina ligt het boompje nog wel (uit te zetten met één vinkje).
+- **Homepage gericht op leden.** Het rode blok heet nu *Voor leden en oud-leden*, met de knop naar het ledenportaal en vier snelkoppelingen: Feestkalender, Foto's, Gouden Dwarsbalk en "Oud-lid?" (Vrienden). De drie wervende kaarten ("Onze eigen wagen" enzovoort) zijn weg.
+- **Neutralere koppen:** "Jaarplanning 2026–2027", "Laatste albums" en "Onze sponsoren", in plaats van de woordgrapjes.
+- **Jaarplanning 2026–2027 ingevoerd:** 20 activiteiten van het Opbokbal (13 november) tot de afsluitingsavond met ledenvergadering (12 februari), elk met een soort (Opkomst, Gala, Optocht, Feestavond of Verenigingsactiviteit). Ze staan in het thema, zodat de overnametool ze op de echte site in één keer toevoegt. Voorbije activiteiten (Opbokbal, Gala JCV) staan bij "Afgelopen evenementen". De eerstvolgende activiteit wordt nu altijd op datum gekozen; alleen als je een activiteit *Extra groot tonen* geeft, staat die groot.
+- Thema-versie: 2.1.0. De bestandsnamen van de zips blijven `…-v2`.
+
+---
+
+
+Versie 2.0 · 2 december 2026
+
+Versie 2.0 is een verbetering van versie 1.0. Het is geen nieuwe start. De techniek, het beheer, de overnametool en alle inhoud uit versie 1.0 zijn behouden. Wat verandert, is vooral **hoe de site eruitziet en aanvoelt**: roder, eigenwijzer en herkenbaarder als De Dwarsliggers.
+
+## In het kort
+
+| | Versie 1.0 | Versie 2.0 |
+|---|---|---|
+| Hoofdkleur | Nachtgroen met rode en groene accenten | **Clubrood #D93A3A dominant** (ongeveer 45% rood, 35% wit en licht, 15% donker, 5% groen) |
+| Kop (menu) | Donker | **Rood**, met het officiële logo en een witte knop Ledenportaal |
+| Openingsbeeld | Foto met donkere gloed | Foto met **rode gloed**, de titel "Wij liggen liever **dwars.**" met *dwars.* op een witte, scheve balk |
+| Beeldtaal | Spoorbaan (rails met liggers) als lijn door de site | **De dwarsband**: een witte, schuine band met lopende tekst. Het spoor is als achtergrondlijn verdwenen en komt alleen nog terug in de cijfers ("spoorbaan"). |
+| Mascotte | Geen | **Het liggende boompje** uit het logo, dat op een paar vaste plekken dwars ligt (nieuw, voorstel) |
+| Footer | Donkergroen | **Bordeauxrood**, met de dwarsband en een grapje helemaal onderaan |
+| Lege staten | Neutraal | Rood en met humor, maar wel eerlijk ("De feestkalender wordt gevuld", "Deze foto's liggen nog even dwars") |
+| Fotoalbums | Toonde alleen wat op de server stond | Toont ook **hoeveel foto's er op de oude site stonden**, en markeert onvolledige albums duidelijk |
+| Echte foto's in de preview | 5 | **22** (één per album; zie document 06) |
+
+## Ontwerp en huisstijl
+
+- **Kleuren.** Rood is nu de basis van de site: de kop, de openingsfoto, de verenigingssectie, de paginakoppen, het aftellen en de Vrienden-oproep. Wit en lichtgrijs zorgen voor rust tussen de rode delen. Groen komt alleen nog uit het logo en het boompje. Goud blijft alleen voor de Gouden Dwarsbalk, nu op een bordeauxrode achtergrond. Kleurreferentie: De Pearse Köp (zie document 08). Er is niets van die site overgenomen.
+- **Rustig waar het functioneel is, gek waar het mag.** Menu, formulieren, het fotoarchief, de lightbox en de beheerpagina's zijn juist rustiger en strakker geworden. Het speelse zit in een paar vaste plekken: de openingsfoto, de dwarsband, de cijfers, het boompje, de lege staten, de 404-pagina en de footer.
+- **Knoppen** zijn nu recht en worden bij aanwijzen schuin geduwd, met een harde schaduw. Datumblokken en cijfertegels liggen een paar graden scheef.
+- **Paginakoppen** zijn rood met een schuine onderkant en een donkerrode "dwarsligger" rechtsboven. De pagina Gouden Dwarsbalk krijgt een eigen bordeaux-gouden kop.
+- **Lettertypen** zijn ongewijzigd: Big Shoulders Display voor koppen en Open Sans voor tekst. Beide staan in het thema zelf.
+
+## Homepage
+
+De volgorde is opnieuw opgebouwd, met afwisselend rustige en uitbundige delen:
+
+1. Openingsfoto met rode gloed, titel, ondertitel, twee knoppen, het eerstvolgende evenement (als er een is) en het liggende boompje.
+2. De **dwarsband** met lopende tekst.
+3. **Feestkalender**: rustig en wit. Zonder evenementen verschijnt een rood blok "Zelfs dwarsliggers plannen vooruit."
+4. **Wie zijn wij?**: grote rode sectie met twee echte foto's als polaroids, drie kaarten ("Onze eigen wagen", "Het hele seizoen feest", "Onze eigen onderscheiding") en de cijfers als witte, scheve tegels.
+5. **Aftellen naar carnaval** op donkerrood.
+6. **Zo ziet dwarsliggen eruit**: fotomozaïek met echte albumcovers.
+7. **Gouden Dwarsbalk** met de laatste winnaar op een gouden balk.
+8. **Instagram**: compact als er geen foto's zijn gekozen.
+9. **Sponsoren** onder de nieuwe kop "Zij liggen nooit dwars", met twee bewegende rijen.
+10. **Word vriend** op rood, met het aantal vrienden.
+
+## Nieuw: humor en verrassingen
+
+Alle nieuwe teksten zijn **voorstellen** en staan in document 08, gemarkeerd als nieuw. Het zijn geen bestaande, officiële slogans van de vereniging.
+
+- **404-pagina:** "Deze pagina ligt dwars." De 0 van 404 is het liggende boompje.
+- **Leeg album:** "Deze foto's liggen nog even dwars", met het aantal foto's van de oude site.
+- **Lege feestkalender:** "Zelfs dwarsliggers plannen vooruit."
+- **Helemaal onderaan:** "Helemaal onderaan? Wij liggen hier ook. Lekker dwars." Het boompje rolt om zodra je er bent.
+- **Openingsfoto:** het boompje ligt rechtsonder. Wijs je het aan, dan gaat het rechtop staan en zegt het "Ik lig hier prima, dank je."
+- Zet je op je apparaat "minder beweging" aan, dan staan alle animaties stil.
+
+## Fotoarchief
+
+- Albumpagina's tonen bij een onvolledig album "x foto's van de y". Daaronder staat een rood blok dat uitlegt hoeveel foto's nog worden overgezet. Een onvolledig album ziet er dus nooit uit alsof het compleet is.
+- Albums zonder cover tonen een rode tegel met het jaartal en de tekst "Albumcover volgt".
+- De overnametool slaat per album het aantal foto's op de oude site op (telling van december 2026). De controletabel toont dit naast het aantal op de server.
+- Webversies (WebP) worden na het aanmaken meteen rechtstreeks gebruikt. Daarvoor zat er tot 12 uur een omweg tussen.
+- 22 van de 32 albums hebben in de preview een echte cover. Zie document 06 voor de stand per album en voor wat er nodig is voor de rest.
+
+## Beheer (Customizer)
+
+Nieuw onder **Weergave > Customizer > Dwarsliggers**:
+
+- *Openingsfoto:* een derde titelregel (standaard "dwars.", op de witte balk).
+- *Huisstijl: dwarsband en liggende boom:* de teksten op de dwarsband (gescheiden door `|`) en een vinkje om het boompje overal aan of uit te zetten.
+- *Onderdelen:* de kop boven "Wie zijn wij?".
+
+De beheerhandleiding (document 02, en in het beheer onder *Dashboard > Handleiding website*) is hierop bijgewerkt.
+
+## Overige verbeteringen
+
+- Een **favicon** met het boompje, voor in het tabblad en als app-icoon op de telefoon. Kiest het bestuur zelf een Site-pictogram, dan gebruikt WordPress dat.
+- De Ledenportaal-knop in de footer is goed leesbaar (rode tekst op wit).
+- Sponsortegels staan op mobiel in twee kolommen in plaats van één lange rij.
+- In de preview verwijst de magazine-link naar de huidige website, in plaats van naar een pagina die niet bestaat.
+- Eerlijke tellingen: het fotoaantal op de homepage komt uit de database en is gelijk aan de telling van de oude site (2.484). Het is dus geen schatting.
+
+## Wat er níet is veranderd
+
+Alles uit versie 1.0 werkt nog:
+
+- de koppeling met NextGEN en de 301-doorverwijzingen van oude albumlinks;
+- de overnametool;
+- de 49 sponsoren, de 25 Dwarsbalk-winnaars, het bestuur en de 24 vrienden;
+- de keuze om het oude Contact Form 7-formulier te blijven gebruiken;
+- de ClubCollect-link, de SEO en de Yoast-samenwerking;
+- de formulieren met spamfilter en AVG-opruiming;
+- de beheerhandleiding.
+
+Aan domein, DNS, e-mail, hosting, de ledenadministratie en de huidige live-site is niets veranderd.
+
+## Welke versie installeren?
+
+**Installeer versie 2.0**: `jcv-dwarsliggers-thema-v2.zip`.
+Versie 1.0 (`jcv-dwarsliggers-website-v1-oplevering.zip`) zit er alleen bij als back-up en om te vergelijken. Beide versies hebben dezelfde themamap (`jcv-dwarsliggers-2027`). Ze kunnen dus niet naast elkaar actief zijn: de nieuwe vervangt de oude bij het uploaden.
