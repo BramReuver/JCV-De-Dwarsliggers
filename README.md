@@ -4,6 +4,10 @@ WordPress-maatwerkthema `jcv-dwarsliggers-2027` voor de website van carnavalsver
 
 Het thema toont de feestkalender, de hoogheden, het fotoarchief (uit de bestaande NextGEN Gallery), de Gouden Dwarsbalk, de sponsoren en de Vrienden, en linkt naar het ledenportaal van ClubCollect.
 
+## Bekijken in de browser
+
+Open [het thema in WordPress Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/BramReuver/JCV-De-Dwarsliggers/main/lokaal/playground.json): een tijdelijke WordPress in je browser met het thema van GitHub en testinhoud. Er wordt niets geïnstalleerd en er verandert niets aan de echte website. Zie [lokaal/LEESMIJ.md](lokaal/LEESMIJ.md) om het op je eigen computer te draaien.
+
 ## Mappenstructuur
 
 ```
@@ -14,6 +18,7 @@ thema/            Het WordPress-thema. Alleen deze map gaat naar de website.
 docs/             Documentatie (01 leesmij t/m 08 concept en huisstijl)
 referentie/       Screenshots per versie en het fotoarchief-manifest
 hulpmiddelen/     Scripts waarmee de statische preview is gemaakt
+lokaal/           Testomgeving (WordPress Playground) met testinhoud en tien archieffoto's
 maak-themazip.sh  Maakt de themazip voor WordPress
 CLAUDE.md         Afspraken, werking van het thema en harde regels
 ```
