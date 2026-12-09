@@ -134,6 +134,7 @@ return array(
 	// volgens telling van de albumpagina's op 2 december 2026; null = pagina kon niet worden gelezen). Ter controle;
 	// de echte overname leest de NextGEN-tabellen in de database.
 	'albums_controle' => array(
+		array( 35, 'Gala foto\'s 2026', '2026-11-20', 318 ),
 		array( 34, 'Gala foto\'s 2024', '2024-11-29', 342 ), array( 33, 'Optocht Langeveen 2024', '2024-02-03', 304 ),
 		array( 32, 'Gala sfeerfoto\'s 2022', '', 182 ), array( 31, 'Gala achterwand 2022', '', 146 ),
 		array( 30, 'Gala', '2017-12-29', 69 ), array( 29, 'Optocht Albergen 2017', '2017-02-19', 58 ),
