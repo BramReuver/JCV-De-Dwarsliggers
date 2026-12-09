@@ -17,6 +17,7 @@ function dw_defaults() {
 		'email_formulieren' => 'jcvdedwarsliggers@gmail.com',
 		'instagram_url'     => 'https://www.instagram.com/jcvdedwarsliggers/',
 		'instagram_naam'    => 'jcvdedwarsliggers',
+		'opening_stijl'     => 'algemeen',
 		'hero_afbeelding'   => 0,
 		'hero_onderschrift' => 'Optocht Langeveen 2024',
 		'hoogheden_hero_foto'  => 0,

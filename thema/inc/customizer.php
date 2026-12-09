@@ -44,9 +44,24 @@ add_action( 'customize_register', function ( WP_Customize_Manager $c ) {
 	$add( 'dw_contact', 'instagram_naam', 'Instagram-naam (zonder @)' );
 
 	// Hero.
-	$c->add_section( 'dw_hero', array( 'title' => 'Homepage: grote openingsfoto', 'panel' => 'dw' ) );
-	$add( 'dw_hero', 'hero_afbeelding', 'Openingsfoto', 'image', array( 'description' => 'Kies een liggende foto van minstens 1920 pixels breed, bij voorkeur een groepsfoto of een optochtfoto. Zonder eigen keuze staat de groepsfoto bij de wagen (Optocht Langeveen 2024).' ) );
-	$add( 'dw_hero', 'hero_onderschrift', 'Klein onderschrift bij de foto (bijvoorbeeld: Optocht Langeveen 2024). Leeg = geen onderschrift.' );
+	$c->add_section( 'dw_hero', array( 'title' => 'Homepage: openingsbeeld', 'panel' => 'dw', 'description' => 'Bovenaan de homepage staat standaard het algemene Dwarsliggers-beeld: het logo met zes foto\'s uit verschillende jaren van het fotoarchief, die elke dag wisselen. Wil je liever één eigen foto, kies dan "Eigen foto".' ) );
+	$c->add_setting( 'dw_opening_stijl', array(
+		'default'           => $d['opening_stijl'],
+		'sanitize_callback' => function ( $v ) { return in_array( $v, array( 'algemeen', 'foto' ), true ) ? $v : 'algemeen'; },
+		'transport'         => 'refresh',
+	) );
+	$c->add_control( 'dw_opening_stijl', array(
+		'label'       => 'Wat staat er bovenaan de homepage?',
+		'section'     => 'dw_hero',
+		'type'        => 'radio',
+		'choices'     => array(
+			'algemeen' => 'Algemeen Dwarsliggers-beeld (standaard)',
+			'foto'     => 'Eigen foto (kies hieronder een foto en een onderschrift)',
+		),
+		'description' => 'Na de bekendmaking van de nieuwe hoogheden staat hun foto bovenaan, wat je hier ook kiest.',
+	) );
+	$add( 'dw_hero', 'hero_afbeelding', 'Eigen foto (alleen bij "Eigen foto")', 'image', array( 'description' => 'Kies een liggende foto van minstens 1920 pixels breed, bij voorkeur een groepsfoto of een optochtfoto. Zonder eigen keuze staat de groepsfoto bij de wagen (Optocht Langeveen 2024).' ) );
+	$add( 'dw_hero', 'hero_onderschrift', 'Klein onderschrift bij de eigen foto (bijvoorbeeld: Optocht Langeveen 2024). Leeg = geen onderschrift.' );
 	$add( 'dw_hero', 'hero_knop_1_tekst', 'Knop 1: tekst' );
 	$add( 'dw_hero', 'hero_knop_1_url', 'Knop 1: link' );
 	$add( 'dw_hero', 'hero_knop_2_tekst', 'Knop 2: tekst' );
