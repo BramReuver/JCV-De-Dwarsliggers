@@ -1,5 +1,15 @@
 # Wijzigingen in versie 2.0 tot en met 2.7
 
+## Versie 2.7.3 · 17 december 2026: sponsorlijst gelijk aan die van het bestuur
+
+- Op verzoek van het bestuur zijn de negen sponsoren van de oude site weggehaald die niet in de "Sponsorlijst voor website" staan: Atlas Promo, Haring o/g Brugger, Huis op Kavel, IVI Bouw, Ostaris Gardens, Schep B.V., Stoker Schilderwerken, T. Morssink Schilderwerken en Toilet Service Twente B.V.
+- De sponsorpagina toont nu precies de 66 bedrijven uit die lijst, alfabetisch.
+
+Themaversie: 2.7.3.
+
+---
+
+
 ## Versie 2.7.2 · 17 december 2026: sponsorlijst aangevuld
 
 - Het bestuur deelde de spreadsheet met het tabblad "Sponsorlijst voor website" (66 bedrijven).

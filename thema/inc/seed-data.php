@@ -60,26 +60,23 @@ return array(
 	),
 
 	'sponsoren' => array(
-		// 49 namen van de oude sponsorpagina (2 december 2026), aangevuld met 26 bedrijven uit de
-		// "Sponsorlijst voor website" van het bestuur (17 december 2026). Alfabetisch.
-		'ABTB Bijen', 'AgriTeam Makelaars', 'Agrosoft Automatisering', 'AJV Logistiek', 'Atlas Promo',
-		'Autobedrijf Maathuis', 'Base Innovations', 'Bed & Breakfast Erve Grootenhuys', 'BN Revisie',
-		'Boomkamp Kaas', 'Boomkamp Veehandel', 'Boomkwekerij Legtenberg', 'Bouwbedrijf Klieverik',
+		// Sponsorlijst van het bestuur ("Sponsorlijst voor website", 17 december 2026): 66 bedrijven, alfabetisch.
+		// 40 namen komen van de oude sponsorpagina, 26 zijn nieuw. Negen oude sponsoren die niet in de lijst staan, zijn weggehaald.
+		'ABTB Bijen', 'AgriTeam Makelaars', 'Agrosoft Automatisering', 'AJV Logistiek', 'Autobedrijf Maathuis',
+		'Base Innovations', 'Bed & Breakfast Erve Grootenhuys', 'BN Revisie', 'Boomkamp Kaas',
+		'Boomkamp Veehandel', 'Boomkwekerij Legtenberg', 'Bouwbedrijf Klieverik',
 		'Burink Constructie Adviesbureau B.V.', 'De Forelderij', 'De Monnik Dranken', 'Detert Safety', 'Devicenow',
 		'DJ Jarzee', 'DJ Sepp', 'Drost Letselschade', 'Droste B.V.', 'Eureka', 'Frans op den Bult',
-		'Handelsonderneming Bjarne Christenhusz', 'Haring o/g Brugger', 'Huis op Kavel',
-		'Huiskes Notaraat Enschede', 'IVI Bouw', 'Iwan Fotografie', 'Jari Hellegers', 'JL Machinebouw',
-		'Landgoed Kaamps', 'LanKo Timmerwerken', 'Leusink Aardappelen', 'Lubbers Kweekerij',
+		'Handelsonderneming Bjarne Christenhusz', 'Huiskes Notaraat Enschede', 'Iwan Fotografie', 'Jari Hellegers',
+		'JL Machinebouw', 'Landgoed Kaamps', 'LanKo Timmerwerken', 'Leusink Aardappelen', 'Lubbers Kweekerij',
 		'Martin Hannink Kleinbouw', 'Metics', 'MG Agri', "Molly's Hair & Make-up", 'Nijhof Schoenen',
-		'Nobbenhuis Bestrating', 'Ostaris Gardens', 'Outdoor ChallengePark', 'P-tax', "Pelle's eten&drinken",
-		'Plee-Mobiel', 'Rabobank', 'Raymond Oude Hesselink', 'Rijschool Erdal Tamer', 'RS Interieurbouw',
-		'Rösler Benelux B.V.', 'Salon Marielle', 'Schep B.V.', 'Schildersbedrijf Geelen V.O.F.', 'SD Verhuur',
-		'Smokerij', 'Sonder Audio Visueel', 'Stoker Schilderwerken', 'Strikker Automobielen', 'Studio Todos',
-		'T. Morssink Schilderwerken', 'TDC Auto Parts', 'Toilet Service Twente B.V.',
-		'Transportbedrijf Hofsté B.V.', 'Transportbedrijf Lesscher B.V.', 'Trimsalon Best Buddy',
-		'TS Bouw & Timmerwerken', 'Tuincentrum Borghuis', 'V.O.F. Tankstation De Witte Beer',
-		'Vennegoor Installatie', 'VIP Taxaties', 'VZ Timmerwerken', 'Weusthof Staalconstructies B.V.',
-		'Zwiep Installatie',
+		'Nobbenhuis Bestrating', 'Outdoor ChallengePark', 'P-tax', "Pelle's eten&drinken", 'Plee-Mobiel',
+		'Rabobank', 'Raymond Oude Hesselink', 'Rijschool Erdal Tamer', 'RS Interieurbouw', 'Rösler Benelux B.V.',
+		'Salon Marielle', 'Schildersbedrijf Geelen V.O.F.', 'SD Verhuur', 'Smokerij', 'Sonder Audio Visueel',
+		'Strikker Automobielen', 'Studio Todos', 'TDC Auto Parts', 'Transportbedrijf Hofsté B.V.',
+		'Transportbedrijf Lesscher B.V.', 'Trimsalon Best Buddy', 'TS Bouw & Timmerwerken', 'Tuincentrum Borghuis',
+		'V.O.F. Tankstation De Witte Beer', 'Vennegoor Installatie', 'VIP Taxaties', 'VZ Timmerwerken',
+		'Weusthof Staalconstructies B.V.', 'Zwiep Installatie',
 	),
 
 	// Officiële logo's, overgenomen van de eigen website van het bedrijf (3 december 2026).
