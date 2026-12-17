@@ -1,6 +1,6 @@
 # Lokale testomgeving
 
-Een WordPress met het thema actief en de testinhoud uit de overnametool (feestkalender, Dwarsbalk-winnaars, sponsoren, bestuur, Vrienden). Van het fotoarchief zitten alleen de tien foto's van het openingsbeeld erbij (`playground-fotos/`, verkleind), zodat de collage bovenaan zichtbaar is. De rest van de fotoalbums staat alleen op de live site.
+Een WordPress met het thema actief en de testinhoud uit de overnametool (feestkalender, Dwarsbalk-winnaars, sponsoren, bestuur, Vrienden). Van het fotoarchief zitten alleen de tien foto's van het openingsbeeld erbij (`playground-fotos/`, verkleind), zodat de collage bovenaan zichtbaar is. De rest van de fotoalbums staat op de live site en in de map `fotoarchief/` (het volledige archief, ongeveer 1,2 GB, niet in git). Die map kun je gebruiken om een lokale WordPress met alle foto's te vullen: zet elk album in `wp-content/gallery/<nextgen_map>/` (zie `fotoarchief/fotoarchief.json`).
 
 ## Direct in de browser (niets installeren)
 

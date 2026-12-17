@@ -1,7 +1,7 @@
 # JCV De Dwarsliggers – websitethema (overdracht voor Claude Code)
 
 Dit is het WordPress-maatwerkthema voor JCV De Dwarsliggers uit Deurningen (carnavalsvereniging, sinds 1998), voor https://jcvdedwarsliggers.nl/.
-Het thema is gebouwd met Claude (versies 2.0 t/m 2.6) en staat nu op versie **2.6.1**. Werk vanaf hier verder. Begin niet opnieuw.
+Het thema is gebouwd met Claude (versies 2.0 t/m 2.7) en staat nu op versie **2.7.0**. Werk vanaf hier verder. Begin niet opnieuw.
 
 Communiceer in het **Nederlands**. Gebruik in lijsten streepjes (-) en geen ronde opsommingstekens.
 
@@ -11,6 +11,7 @@ Communiceer in het **Nederlands**. Gebruik in lijsten streepjes (-) en geen rond
 - `docs/` bevat de documentatie: 01 leesmij, 02 beheerhandleiding, 03 installatie, 04 open punten, 05 wijzigingen per versie, 06 fotoarchief, 07 testresultaten, 08 concept en huisstijl. Lees 05 en 08 voordat je iets aan de vormgeving verandert.
 - `referentie/` bevat screenshots (v2.5, de homepage van v2.6) en het fotoarchief-manifest (welke albums en foto's er zijn).
 - `hulpmiddelen/preview-export/` bevat de scripts waarmee de statische preview is gemaakt. De paden daarin wijzen naar de oude werkomgeving (`/home/claude/...`), dus pas ze aan als je ze wilt gebruiken. Voor gewoon thema-onderhoud heb je ze niet nodig.
+- `fotoarchief/` bevat het volledige fotoarchief (33 albums, 2.802 foto's, met `fotoarchief.json`). Het staat **niet in git** en hoort niet in de themazip. Gebruik het alleen om lokaal te testen.
 - `maak-themazip.sh` maakt `jcv-dwarsliggers-thema.zip`. Die upload je in WordPress via Weergave > Thema's > Nieuwe toevoegen > Thema uploaden > Huidige vervangen.
 
 ## Hoe het thema in elkaar zit

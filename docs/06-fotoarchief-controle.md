@@ -14,6 +14,18 @@ Versie 2.2 · 3 december 2026
 
 **Het fotoarchief is compleet.** Alle 2.484 foto's uit alle 32 albums zijn opgehaald, gecontroleerd (geen enkel kapot bestand) en staan in de preview. Per album is het aantal overal gelijk: op de oude site, in de lijst, op schijf en in de preview. Op de echte site toont het thema dezelfde foto's rechtstreeks uit NextGEN.
 
+## Aanvulling 17 december 2026: het volledige fotoarchief ontvangen
+
+Het bestuur heeft het hele fotoarchief aangeleverd, in vier zips (`jcv-fotoarchief-deel1-2011-2015` tot en met `deel4-2026`).
+
+- Uitgepakt in de map `fotoarchief/` naast het thema: 33 mappen, één per album, met `fotoarchief.json`, `fotoarchief.csv` en `LEESMIJ.md`.
+- Gecontroleerd tegen `fotoarchief.json` en tegen ons eigen `fotoarchief-manifest.json`: **33 albums, 2.802 foto's, niets ontbreekt en er zijn geen extra bestanden**. Ook de volgorde per album is gelijk.
+- De map staat **niet in git** (ongeveer 1,2 GB) en zit niet in de themazip. Zo vraagt de LEESMIJ van het archief het ook. Hij dient om lokaal te testen en als back-up.
+- De lokale testsite toont nu alle albums compleet, ook Gala foto's 2026 met alle 318 foto's.
+- Op de echte website verandert er niets: het thema leest de foto's daar rechtstreeks uit NextGEN.
+- In het archief zijn de bestandsnamen in kleine letters. In NextGEN hebben 399 namen hoofdletters (bijvoorbeeld `Qlickfotografie_150208_059.jpg`). Voor de lokale test zijn de bestanden onder de NextGEN-naam gezet, net als op de server.
+- De camerafoto's van Optocht Langeveen 2024 en Gala foto's 2026 zijn in het archief verkleind tot 2.400 pixels. De originelen blijven op de server.
+
 ## Aanvulling 9 december 2026: Gala foto's 2026
 
 Op de oude site is een nieuw album bijgekomen:

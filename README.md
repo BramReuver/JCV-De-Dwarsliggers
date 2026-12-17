@@ -19,6 +19,7 @@ docs/             Documentatie (01 leesmij t/m 08 concept en huisstijl)
 referentie/       Screenshots per versie en het fotoarchief-manifest
 hulpmiddelen/     Scripts waarmee de statische preview is gemaakt
 lokaal/           Testomgeving (WordPress Playground) met testinhoud en tien archieffoto's
+fotoarchief/      Het volledige fotoarchief (33 albums, 2.802 foto's). Alleen lokaal, staat niet in git
 maak-themazip.sh  Maakt de themazip voor WordPress
 CLAUDE.md         Afspraken, werking van het thema en harde regels
 ```
