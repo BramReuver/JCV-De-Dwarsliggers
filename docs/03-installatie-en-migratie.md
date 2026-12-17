@@ -21,7 +21,7 @@ Het uitgangspunt is: **de huidige website blijft online en ongewijzigd** totdat 
    - Staat versie 1.0 er al op? Dan vraagt WordPress of je het thema wilt *vervangen door de geüploade versie*. Kies dat. Inhoud en instellingen blijven bewaard.
    - Het nieuwe thema heeft een eigen mapnaam (`jcv-dwarsliggers-2027`). Het oude thema (`dwarsliggers`) blijft dus gewoon staan.
 4. Ga naar **Gereedschap > Dwarsliggers-overname**:
-   1. *Stap 1 – Bestaande inhoud overnemen.* Dit maakt bestuur, Dwarsbalk-winnaars, sponsoren, vrienden en de magazinelink aan, plus de nieuwe pagina's Over ons, Nieuws en Privacyverklaring. De huidige instellingen voor homepage en berichtenpagina worden eerst bewaard (zie "Terugdraaien").
+   1. *Stap 1 – Bestaande inhoud overnemen.* Dit maakt bestuur, Dwarsbalk-winnaars, sponsoren, vrienden en het boekje van 2026 aan, plus de nieuwe pagina's Over ons, Nieuws en Privacyverklaring. De huidige instellingen voor homepage en berichtenpagina worden eerst bewaard (zie "Terugdraaien").
    2. *Stap 2 – Fotoalbums overnemen.* Dit maakt de 32 albums aan vanuit NextGEN. De foto's zelf worden niet verplaatst.
    3. *Stap 3 – Webversies aanmaken.* Laat het venster openstaan tot "klaar". De tool maakt per foto drie versies (480, 960 en 1600 px), steeds twee foto's per keer. Sommige originelen zijn 6000 px en ruim 10 MB (onder andere Optocht Langeveen 2024). Reken op ongeveer 1 tot 2 uur voor alle 2.484 foto's. Stopt het halverwege (bijvoorbeeld omdat de laptop in slaap valt), klik dan opnieuw op Start: foto's die al klaar zijn, worden overgeslagen.
    4. Controleer de tabel **Controle: foto's per album**. Elke rij moet "✔ compleet" tonen. Bij "ontbreken" staat een foto wel in de database, maar niet op de server. Die was dus op de oude site ook al stuk. De kolom *Op oude site (telling dec. 2026)* is ter vergelijking (zie document 06).
@@ -32,7 +32,7 @@ Het uitgangspunt is: **de huidige website blijft online en ongewijzigd** totdat 
    - *Aftellen*: zet het aan en vul de bevestigde datum in.
    - *Huisstijl: dwarsband en liggende boom*: pas de teksten aan of zet het boompje uit, afhankelijk van het besluit over document 08.
    - *Site-identiteit*: het officiële logo zit al in het thema. Wil je een ander logo of favicon, kies het dan hier.
-6. Vul aan wat in `04-ontbrekend-en-toegang.md` staat: foto's van Dwarsbalk-winnaars, magazine-PDF, sponsorlogo's en de introtekst van de Vrienden-pagina. Kies ook een andere cover voor het album Hades 2015 (zie document 06).
+6. Vul aan wat in `04-ontbrekend-en-toegang.md` staat: foto's van Dwarsbalk-winnaars, het boekje van 2027 (vanaf 10 januari), sponsorlogo's en de introtekst van de Vrienden-pagina. Kies ook een andere cover voor het album Hades 2015 (zie document 06).
 7. **Test** op staging:
    - [ ] Alle menu-items en knoppen, op telefoon en computer.
    - [ ] Een paar oude albumlinks, bv. `/fotoalbum/?album=all&gallery=34`. Die moeten doorsturen naar het juiste album.
@@ -74,11 +74,11 @@ Geen DNS-wijziging nodig: de nieuwe site draait op dezelfde installatie onder **
 | `/sponsoren/` | `/sponsoren/` | Zelfde adres, plus "sponsor worden"-formulier |
 | `/contact/` | `/contact/` | Zelfde adres, plus contactformulier |
 | `/vrienden-van-dwarsliggers/` | `/vrienden-van-dwarsliggers/` | Zelfde adres, nieuw formulier |
-| `/695` (magazine) | `/695` | Blijft werken; ook te vinden via `/magazine/` |
+| `/695` (magazine) | `/magazine/` | Gaf op de oude site een 404. Stuurt nu door (301) naar het overzicht van de boekjes |
 | `app.clubcollect.com/ma/3323395c…` | ongewijzigd | Ledenportaal |
 | – | `/over-ons/` | Nieuw |
 | – | `/agenda/` | Nieuw: feestkalender (evenementen op `/agenda/{naam}/`) |
-| – | `/magazine/` | Nieuw |
+| – | `/magazine/` | Nieuw: overzicht van de boekjes, in het menu als "Boekje" |
 | – | `/nieuws/` | Nieuw |
 | – | `/privacyverklaring/` | Nieuw (concept) |
 | – | `/wp-sitemap.xml` | Sitemap (of die van Yoast) |

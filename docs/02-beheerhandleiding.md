@@ -103,8 +103,8 @@ Zie stap 8.
   weet je zeker dat het de goede en nieuwste versie is. Zet het bij
   *Uitgelichte afbeelding*. Is het logo wit (alleen leesbaar op een
   donkere achtergrond)? Vink dan *Logo op een zwarte tegel tonen* aan.
-  Vier sponsoren hebben al een logo: AgriTeam, Autobedrijf Maathuis,
-  Burink en Drost (zie document 04).
+  Vijf sponsoren hebben al een logo: AgriTeam, Autobedrijf Maathuis,
+  Burink, Drost en Rösler (zie document 04).
 - **Volgorde:** het getal bij *Volgorde* (Pagina-attributen). Lager
   staat eerder.
 - **Verwijderen:** beweeg over de naam in de lijst en klik op
@@ -129,11 +129,27 @@ Zie stap 8.
   \> Nieuw toevoegen) als hij of zij daar toestemming voor heeft
   gegeven. Dat staat in de inzending.
 
-## 7. Magazine
+## 7. Boekje
 
-Magazines \> Nieuw toevoegen. Kies bij *PDF-bestand* het bestand
-(uploaden mag direct in het venster), voeg de cover toe als uitgelichte
-afbeelding en publiceer.
+In het menu staat het kopje **Boekje**. Dat gaat naar het overzicht
+van de boekjes (`/magazine/`). Het nieuwste boekje staat bovenaan, met
+de knoppen *Bekijken* en *Download PDF*.
+
+Een nieuw boekje online zetten (bijvoorbeeld het boekje van 2027, op
+10 januari):
+
+1. Ga naar Magazines \> Nieuw toevoegen.
+2. Titel: de naam van het boekje.
+3. Kies bij *PDF-bestand* het bestand (uploaden mag direct in het
+   venster) en vul bij *Jaar / seizoen* het jaar in.
+4. Voeg eventueel de voorkant toe als uitgelichte afbeelding. Zonder
+   voorkant toont de site een rood omslag met het logo en het jaar.
+5. Publiceer. Het boekje staat direct bovenaan het overzicht.
+
+Het boekje van 2026 ("Dwarsliggers presents Tropisch carnaval") staat
+er al in. Het kopje heet in het beheer nog *Magazines*; in het menu
+heet het *Boekje*. Gebruik je een eigen menu (Weergave \> Menu's)?
+Voeg het kopje dan zelf toe als aangepaste link naar `/magazine/`.
 
 ## 8. Homepage, aftellen en Instagram
 

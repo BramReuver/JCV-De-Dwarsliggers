@@ -1,4 +1,33 @@
-# Wijzigingen in versie 2.0 tot en met 2.6
+# Wijzigingen in versie 2.0 tot en met 2.7
+
+## Versie 2.7.0 · 17 december 2026: kopje Boekje, volledig fotoarchief en een extra sponsorlogo
+
+Aanleiding: het bestuur heeft de site goedgekeurd, met drie wensen voor de livegang op 10 januari 2027.
+
+**Kopje Boekje**
+- In het hoofdmenu staat een nieuw kopje **Boekje**, tussen Foto's en Gouden Dwarsbalk. Het gaat naar het overzicht van de boekjes (`/magazine/`), met het nieuwste boekje bovenaan.
+- Het onderdeel Magazine stond eerst alleen in het uitklapmenu onder Over ons. Daar is het weggehaald, zodat het niet twee keer in het menu staat.
+- Op de oude site stond bovenaan elke pagina een groene balk "Download het Dwarliggers magazine!". Die linkte naar `/695`, en dat gaf een 404. De PDF zelf staat wel op de server: "Dwarsliggers presents Tropisch carnaval" (januari 2026).
+- Het boekje van 2026 staat nu met het directe adres van die PDF in het overzicht, met het jaar 2026 erbij.
+- De oude link `/695` stuurt nu door (301) naar het overzicht van de boekjes.
+- Het boekje van 2027 zet het bestuur er op 10 januari zelf bij, via *Magazines > Nieuw toevoegen*. Zie document 02, paragraaf 7.
+- Met acht kopjes past het menu op een breedte van 1141 tot 1320 pixels net niet op één regel. Daar staan de kopjes nu iets dichter bij elkaar, en een kopje breekt nooit meer over twee regels. Op bredere schermen en op mobiel verandert er niets.
+
+**Volledig fotoarchief**
+- Het bestuur leverde het hele archief aan: 33 albums en 2.802 foto's.
+- Het staat nu in `fotoarchief/`, naast het thema. Alles is gecontroleerd tegen het manifest: er ontbreekt niets.
+- De map staat niet in git en niet in de themazip (ongeveer 1,2 GB). Op de echte site leest het thema de foto's rechtstreeks uit NextGEN, zoals altijd.
+- De lokale testsite toont nu alle albums compleet. Zie document 06.
+
+**Sponsorlogo's**
+- Het logo van Rösler Benelux is erbij gekomen: het witte logo uit de kop van rosler.com, op een zwarte tegel, met de website erbij.
+- Rabobank: hun website weigert automatische verzoeken, dus daar staat nog de naam.
+- Bij de andere 43 sponsoren kon ik niet met zekerheid vaststellen welke website van het juiste bedrijf is. Daar staat dus nog de naam. Een verkeerd logo is erger dan een naam. Het advies blijft: vraag de sponsoren om hun eigen logo.
+
+Themaversie: 2.7.0.
+
+---
+
 
 ## Versie 2.6.1 · 9 december 2026: album Gala foto's 2026
 
