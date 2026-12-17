@@ -56,7 +56,7 @@ Dit is ongewijzigd sinds versie 1.0:
 | Ontwerp, alle pagina's, navigatie, desktop, tablet en mobiel | ✅ Werkt (getest, zie document 07) |
 | Fotoarchief, zoeken, filteren, fotoviewer | ✅ Werkt, met alle 2.484 foto's in alle 32 albums, ook in de preview. |
 | Preview met alle foto's | ✅ Alle 2.484 foto's staan lokaal in de preview, per album gecontroleerd (document 06). |
-| Bestuur, Dwarsbalk, 66 sponsoren (volgens de sponsorlijst van het bestuur, december 2026), vrienden, magazine | ✅ Overgenomen. Graag het bestuur controleren. |
+| Bestuur, Dwarsbalk, 64 sponsoren (de groene bedrijven uit "Sponsoring CV 2027" van het bestuur), vrienden, magazine | ✅ Overgenomen. Graag het bestuur controleren. |
 | Feestkalender en aftellen | ✅ De jaarplanning 2026–2027 (20 activiteiten) staat erin. Het aftellen gaat naar de Optocht Deurningen, 6 februari 2027. |
 | Hoogheden op de homepage | ✅ King Sepp en Admiraal Stef (2026), met hun poster. Na de bekendmaking van de nieuwe hoogheden in de Customizer vervangen (document 02, hoofdstuk 8). |
 | Formulieren | ✅ Werken en worden opgeslagen. ⚠️ Of de e-mail aankomt, moet op de live-site worden getest. |

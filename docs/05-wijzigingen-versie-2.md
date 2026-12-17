@@ -1,5 +1,19 @@
 # Wijzigingen in versie 2.0 tot en met 2.7
 
+## Versie 2.7.4 · 17 december 2026: sponsoren volgens "Sponsoring CV 2027"
+
+- Het bestuur stuurde het bestand "Sponsoring CV 2027", met de afspraak: elk bedrijf dat op het eerste tabblad ("Sponsoren boekje 2027") groen is, mag op de site.
+- Op dat tabblad zijn 64 bedrijfsnamen groen. Die stonden allemaal al op de site.
+- Geelen (Schildersbedrijf Geelen V.O.F.) en SD Verhuur zijn daar roze, niet groen. Ze zijn van de sponsorpagina gehaald.
+- De bedrijven met een witte cel (onder andere Wijngaard Kotter, Garage Lubbers en Huis Op Kavel) staan er niet op, en stonden er ook niet op.
+- Uit het bestand zijn alleen de bedrijfsnamen gebruikt. Contactgegevens staan niet in het thema of in de documentatie.
+- De sponsorpagina toont nu 64 bedrijven, alfabetisch.
+
+Themaversie: 2.7.4.
+
+---
+
+
 ## Versie 2.7.3 · 17 december 2026: sponsorlijst gelijk aan die van het bestuur
 
 - Op verzoek van het bestuur zijn de negen sponsoren van de oude site weggehaald die niet in de "Sponsorlijst voor website" staan: Atlas Promo, Haring o/g Brugger, Huis op Kavel, IVI Bouw, Ostaris Gardens, Schep B.V., Stoker Schilderwerken, T. Morssink Schilderwerken en Toilet Service Twente B.V.

@@ -60,8 +60,8 @@ return array(
 	),
 
 	'sponsoren' => array(
-		// Sponsorlijst van het bestuur ("Sponsorlijst voor website", 17 december 2026): 66 bedrijven, alfabetisch.
-		// 40 namen komen van de oude sponsorpagina, 26 zijn nieuw. Negen oude sponsoren die niet in de lijst staan, zijn weggehaald.
+		// Sponsoren 2027 volgens het bestuur: de groene bedrijven op het eerste tabblad van "Sponsoring CV 2027"
+		// (17 december 2026), 64 bedrijven, alfabetisch. Geelen en SD Verhuur zijn daar niet groen en staan er dus niet in.
 		'ABTB Bijen', 'AgriTeam Makelaars', 'Agrosoft Automatisering', 'AJV Logistiek', 'Autobedrijf Maathuis',
 		'Base Innovations', 'Bed & Breakfast Erve Grootenhuys', 'BN Revisie', 'Boomkamp Kaas',
 		'Boomkamp Veehandel', 'Boomkwekerij Legtenberg', 'Bouwbedrijf Klieverik',
@@ -72,7 +72,7 @@ return array(
 		'Martin Hannink Kleinbouw', 'Metics', 'MG Agri', "Molly's Hair & Make-up", 'Nijhof Schoenen',
 		'Nobbenhuis Bestrating', 'Outdoor ChallengePark', 'P-tax', "Pelle's eten&drinken", 'Plee-Mobiel',
 		'Rabobank', 'Raymond Oude Hesselink', 'Rijschool Erdal Tamer', 'RS Interieurbouw', 'Rösler Benelux B.V.',
-		'Salon Marielle', 'Schildersbedrijf Geelen V.O.F.', 'SD Verhuur', 'Smokerij', 'Sonder Audio Visueel',
+		'Salon Marielle', 'Smokerij', 'Sonder Audio Visueel',
 		'Strikker Automobielen', 'Studio Todos', 'TDC Auto Parts', 'Transportbedrijf Hofsté B.V.',
 		'Transportbedrijf Lesscher B.V.', 'Trimsalon Best Buddy', 'TS Bouw & Timmerwerken', 'Tuincentrum Borghuis',
 		'V.O.F. Tankstation De Witte Beer', 'Vennegoor Installatie', 'VIP Taxaties', 'VZ Timmerwerken',
