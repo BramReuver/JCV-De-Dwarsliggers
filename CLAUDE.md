@@ -1,7 +1,7 @@
 # JCV De Dwarsliggers – websitethema (overdracht voor Claude Code)
 
 Dit is het WordPress-maatwerkthema voor JCV De Dwarsliggers uit Deurningen (carnavalsvereniging, sinds 1998), voor https://jcvdedwarsliggers.nl/.
-Het thema is gebouwd met Claude (versies 2.0 t/m 2.7) en staat nu op versie **2.7.0**. Werk vanaf hier verder. Begin niet opnieuw.
+Het thema is gebouwd met Claude (versies 2.0 t/m 2.7) en staat nu op versie **2.7.1**. Werk vanaf hier verder. Begin niet opnieuw.
 
 Communiceer in het **Nederlands**. Gebruik in lijsten streepjes (-) en geen ronde opsommingstekens.
 
@@ -37,7 +37,7 @@ Communiceer in het **Nederlands**. Gebruik in lijsten streepjes (-) en geen rond
 
 - De site is vooral voor **leden en oud-leden**. Belangrijk zijn: hoogheden, activiteiten, feestkalender, fotoarchief, nieuws, historie, Gouden Dwarsbalk, ledenportaal en herinneringen. Houd commerciële teksten en oproepen beperkt. Noem "leden en oud-leden" niet letterlijk op de site; het is alleen een richtlijn.
 - Gebruik natuurlijke, korte en informele teksten. Gebruik geen slogans, geen geforceerde woordgrappen en geen AI-achtige zinnen. De site hoeft niet steeds te vertellen dat wij de Dwarsliggers zijn. Het eigenwijze karakter komt uit de foto's en de sfeer.
-- Behoud de **rode huisstijl**. Grafische elementen alleen als ze echt mooi zijn. "Meer verenigingswebsite, minder marketingcampagne."
+- Behoud de **rode huisstijl**. De officiële clubkleur is **#CC0605** (`--rood` in `main.css`). Grafische elementen alleen als ze echt mooi zijn. "Meer verenigingswebsite, minder marketingcampagne."
 - **Gouden Dwarsbalk:** geen eerbetoon en geen Oscar. Hij gaat naar wie de club het afgelopen jaar het meest dwars heeft gezeten, met humor en een knipoog.
 - **Hoogheden:** de bekendmaking is op 9 januari 2027. Het bestuur zet de grote foto en de namen klaar in de Customizer.
 - De jaarplanning staat als evenementen in WordPress. De homepage en het archief werken automatisch op datum. Verzin geen tijden of locaties.

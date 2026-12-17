@@ -28,7 +28,7 @@ Versie 2.5 · 4 december 2026 (homepage: de foto centraal, hoogheden en feestkal
 
 Versie 2.0 bouwt voort op versie 1.0. Er is niet opnieuw begonnen. De techniek, het beheer, de overnametool en alle inhoud zijn gebleven. Wat er nieuw is:
 
-- **Rood is de basis.** Clubrood #D93A3A in de kop, de openingsfoto, de paginakoppen en de grote secties, met wit voor rust. Ongeveer 45% rood, 35% wit en licht, 15% donker en 5% groen.
+- **Rood is de basis.** Clubrood in de kop (sinds versie 2.7.1 de officiële clubkleur #CC0605), de openingsfoto, de paginakoppen en de grote secties, met wit voor rust. Ongeveer 45% rood, 35% wit en licht, 15% donker en 5% groen.
 - **Een sterkere Dwarsliggers-identiteit:** *professioneel in uitvoering, eigenwijs in karakter, lekker dwars in uitstraling.* Daarvoor zijn er de witte dwarsband met lopende tekst, schuine accenten en het **liggende boompje** uit het officiële logo.
 - **Humor op vaste plekken:** de 404-pagina ("Deze pagina ligt dwars."), lege albums, een lege feestkalender en helemaal onderaan de pagina. De functionele delen (menu, formulieren, fotoarchief, beheer) zijn juist rustiger geworden.
 - **Het officiële logo** (transparante PNG) is verwerkt, net als een favicon met het boompje.

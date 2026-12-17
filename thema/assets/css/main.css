@@ -6,7 +6,7 @@
            of witte balk die schuin over de pagina ligt, het woord "dwars." op een
            scheve balk, en de boom uit het logo die letterlijk dwarsligt.
    PICTURE Echte verenigingsfoto's met een rode gloed; balken met lopende tekst.
-   COLOUR  Dwarsliggers-rood #D93A3A domineert (header, grote vlakken, footer),
+   COLOUR  Dwarsliggers-rood #CC0605 (officieel) domineert (header, grote vlakken, footer),
            met donkerrood, gebroken wit en antraciet; groen #75B332 alleen als
            verrassend accent; goud uitsluitend voor de Gouden Dwarsbalk.
    TYPE    Big Shoulders Display (koppen) + Open Sans (tekst, letter van het logo).
@@ -20,12 +20,12 @@
 @font-face { font-family: "Open Sans"; font-weight: 800; font-style: normal; font-display: swap; src: url("../fonts/open-sans-latin-800-normal.woff2") format("woff2"); }
 
 :root {
-	--rood: #d93a3a;
-	--rood-d: #b8262c;      /* knop-hover, randen */
-	--rood-dd: #8f1b21;     /* donkerrode vlakken */
+	--rood: #cc0605;       /* officiële clubkleur */
+	--rood-d: #a80504;      /* knop-hover, randen */
+	--rood-dd: #860405;     /* donkerrode vlakken */
 	--bordeaux: #5a0e13;    /* footer, Dwarsbalk */
-	--rood-l: #fbe5e3;      /* zachte roodtint */
-	--rood-ll: #fdf2f1;
+	--rood-l: #fae6e6;      /* zachte roodtint */
+	--rood-ll: #fcf3f2;
 	--wit: #ffffff;
 	--licht: #faf6f3;       /* gebroken wit */
 	--lichtgrijs: #ece7e3;
@@ -191,7 +191,7 @@ main:focus { outline: none; box-shadow: none; }
 .hero__beeld { position: absolute; inset: 0; }
 .hero__beeld img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 42%; animation: hero-in 1.6s var(--ease) both; }
 .hero__beeld::after { content: ""; position: absolute; inset: 0; background:
-	linear-gradient(100deg, rgba(196, 40, 46, .97) 0%, rgba(217, 58, 58, .9) 34%, rgba(217, 58, 58, .45) 58%, rgba(217, 58, 58, .05) 82%),
+	linear-gradient(100deg, rgba(184, 6, 5, .97) 0%, rgba(204, 6, 5, .9) 34%, rgba(204, 6, 5, .45) 58%, rgba(204, 6, 5, .05) 82%),
 	linear-gradient(0deg, rgba(90, 14, 19, .55) 0%, rgba(90, 14, 19, 0) 40%); }
 .hero__inhoud { position: relative; }
 .hero__naam { display: inline-block; margin: 0 0 18px; padding: 6px 12px; background: #fff; color: var(--rood-d); font: 800 15px/1.2 var(--tekst); }
@@ -212,7 +212,7 @@ main:focus { outline: none; box-shadow: none; }
 @media (max-width: 860px) {
 	.hero { min-height: 0; padding-top: 48px; }
 	.hero__beeld img { object-position: 65% 40%; }
-	.hero__beeld::after { background: linear-gradient(0deg, rgba(185, 34, 40, .97) 0%, rgba(217, 58, 58, .86) 55%, rgba(217, 58, 58, .45) 100%); }
+	.hero__beeld::after { background: linear-gradient(0deg, rgba(168, 5, 4, .97) 0%, rgba(204, 6, 5, .86) 55%, rgba(204, 6, 5, .45) 100%); }
 	.hero__eerstvolgend { position: relative; right: auto; top: auto; margin: 30px max(5vw, 18px) 0; }
 	.hero .ligboom, .hero .ligboom-tip { display: none; }
 }
@@ -459,7 +459,7 @@ a.sponsortegel:hover { background: var(--rood); color: #fff; box-shadow: none; }
 .zoekveld input { width: 100%; height: 52px; padding: 0 16px 0 48px; border: 2px solid var(--lichtgrijs); background: var(--licht); font: 600 16px var(--tekst); border-radius: 0; }
 .zoekveld input:focus { outline: none; border-color: var(--rood); background: #fff; }
 .archief__filters { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
-.keuze select { height: 52px; padding: 0 40px 0 16px; border: 2px solid var(--lichtgrijs); border-radius: 0; background: var(--licht) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23d93a3a' stroke-width='2.4'/%3E%3C/svg%3E") no-repeat right 14px center; font: 700 16px var(--tekst); appearance: none; }
+.keuze select { height: 52px; padding: 0 40px 0 16px; border: 2px solid var(--lichtgrijs); border-radius: 0; background: var(--licht) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23cc0605' stroke-width='2.4'/%3E%3C/svg%3E") no-repeat right 14px center; font: 700 16px var(--tekst); appearance: none; }
 .keuze select:focus { outline: none; border-color: var(--rood); }
 .chips, .filterbalk { display: flex; flex-wrap: wrap; gap: 8px; }
 .filterbalk { margin-bottom: 26px; }
@@ -618,8 +618,8 @@ a.sponsortegel:hover { background: var(--rood); color: #fff; box-shadow: none; }
 .verplicht { color: var(--rood); }
 .optioneel { font-weight: 400; color: var(--grijs); font-size: 14px; }
 .veld input, .veld textarea, .veld select { width: 100%; min-height: 50px; padding: 12px 14px; border: 2px solid var(--lichtgrijs); border-radius: 0; background: var(--licht); font: 400 16px/1.4 var(--tekst); color: var(--antraciet); transition: border-color .2s, box-shadow .2s, background .2s; appearance: none; }
-.veld select { background: var(--licht) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23d93a3a' stroke-width='2.4'/%3E%3C/svg%3E") no-repeat right 14px center; padding-right: 40px; }
-.veld input:focus, .veld textarea:focus, .veld select:focus { outline: none; border-color: var(--rood); background: #fff; box-shadow: 0 0 0 4px rgba(217, 58, 58, .15); }
+.veld select { background: var(--licht) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23cc0605' stroke-width='2.4'/%3E%3C/svg%3E") no-repeat right 14px center; padding-right: 40px; }
+.veld input:focus, .veld textarea:focus, .veld select:focus { outline: none; border-color: var(--rood); background: #fff; box-shadow: 0 0 0 4px rgba(204, 6, 5, .15); }
 .veld--fout input, .veld--fout textarea, .veld--fout select { border-color: var(--rood); background: var(--rood-ll); }
 .veld__fout { margin: 0; font-size: 14px; font-weight: 700; color: var(--rood-d); }
 .veld--check label { display: flex; gap: 12px; align-items: flex-start; font-weight: 600; cursor: pointer; }
@@ -716,8 +716,8 @@ a.sponsortegel:hover { background: var(--rood); color: #fff; box-shadow: none; }
 /* ---------- v2.1: rustige openingsfoto (plek voor de hoogheden) en snelkoppelingen voor leden ---------- */
 .hero { min-height: min(calc(78svh - var(--kop-h)), 760px); justify-content: flex-end; padding: clamp(48px, 7vw, 96px) 0 calc(var(--schuin) * .5 + 56px); }
 .hero__beeld::after { background:
-	linear-gradient(0deg, rgba(143, 27, 33, .92) 0%, rgba(185, 34, 40, .55) 32%, rgba(217, 58, 58, .12) 62%, rgba(217, 58, 58, 0) 100%),
-	linear-gradient(100deg, rgba(196, 40, 46, .5) 0%, rgba(217, 58, 58, 0) 45%); }
+	linear-gradient(0deg, rgba(134, 4, 5, .92) 0%, rgba(168, 5, 4, .55) 32%, rgba(204, 6, 5, .12) 62%, rgba(204, 6, 5, 0) 100%),
+	linear-gradient(100deg, rgba(184, 6, 5, .5) 0%, rgba(204, 6, 5, 0) 45%); }
 .hero__naam { margin-bottom: 22px; }
 .hero__onder { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 22px 32px; }
 .hero__eerstvolgend { position: relative; right: auto; top: auto; max-width: 380px; }
@@ -730,7 +730,7 @@ a.sponsortegel:hover { background: var(--rood); color: #fff; box-shadow: none; }
 .hero--hoogheden { min-height: min(calc(100svh - var(--kop-h)), 900px); }
 @media (max-width: 860px) {
 	.hero { min-height: 62svh; padding-top: 48px; }
-	.hero__beeld::after { background: linear-gradient(0deg, rgba(143, 27, 33, .95) 0%, rgba(185, 34, 40, .7) 45%, rgba(217, 58, 58, .15) 100%); }
+	.hero__beeld::after { background: linear-gradient(0deg, rgba(134, 4, 5, .95) 0%, rgba(168, 5, 4, .7) 45%, rgba(204, 6, 5, .15) 100%); }
 	.hero__eerstvolgend { margin: 0; }
 }
 .anders--links { grid-template-columns: repeat(4, minmax(0, 1fr)); }

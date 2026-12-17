@@ -31,8 +31,8 @@ Vanaf versie 2.1 ligt het boompje niet meer op de openingsfoto; die plek is voor
 
 | Kleur | Code | Gebruik | Aandeel |
 |---|---|---|---|
-| Clubrood | `#D93A3A` | Kop, openingsfoto, verenigingssectie, paginakoppen, knoppen, labels | ± 45% |
-| Donkerrood / bordeaux | `#B8262C`, `#8F1B21`, `#5A0E13` | Aftellen, Gouden Dwarsbalk, footer, schaduwen | (deel van rood) |
+| Clubrood (officieel) | `#CC0605` (tot versie 2.7.0: `#D93A3A`) | Kop, openingsfoto, verenigingssectie, paginakoppen, knoppen, labels | ± 45% |
+| Donkerrood / bordeaux | `#A80504`, `#860405`, `#5A0E13` | Aftellen, Gouden Dwarsbalk, footer, schaduwen | (deel van rood) |
 | Wit en licht | `#FFFFFF`, `#FAF6F3` | Feestkalender, fotoarchief, sponsoren, formulieren: de rustige delen | ± 35% |
 | Antraciet | `#1F1B1B` | Tekst, de achtergrond van de albumgalerij | ± 15% |
 | Spar-groen | `#75B332` | Alleen uit het logo en het boompje | ± 5% |

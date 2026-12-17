@@ -1,5 +1,21 @@
 # Wijzigingen in versie 2.0 tot en met 2.7
 
+## Versie 2.7.1 · 17 december 2026: officiële clubkleur
+
+- Het bestuur gaf de officiële kleurcode van de Dwarsliggers door: **#CC0605**. Het rood van de site was #D93A3A, een lichtere, wat zachtere tint.
+- De hoofdkleur (`--rood`) is nu #CC0605. Op dezelfde manier zijn de tinten die ervan zijn afgeleid aangepast:
+  - donkerrood voor knoppen bij aanwijzen: #A80504 (was #B8262C);
+  - donkerrode vlakken: #860405 (was #8F1B21);
+  - zachte roodtinten: #FAE6E6 en #FCF3F2 (waren #FBE5E3 en #FDF2F1);
+  - de rode kleurverlopen over foto's, de focusrand van formuliervelden en het pijltje in keuzelijsten.
+- Bordeaux (footer, Gouden Dwarsbalk), groen en goud blijven zoals ze waren. Er is verder niets aan de vormgeving veranderd.
+- Witte tekst op het nieuwe rood is beter leesbaar: het contrast gaat van 4,5 naar 5,8 (de norm voor gewone tekst is 4,5).
+
+Themaversie: 2.7.1.
+
+---
+
+
 ## Versie 2.7.0 · 17 december 2026: kopje Boekje, volledig fotoarchief en een extra sponsorlogo
 
 Aanleiding: het bestuur heeft de site goedgekeurd, met drie wensen voor de livegang op 10 januari 2027.

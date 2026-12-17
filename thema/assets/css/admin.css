@@ -4,7 +4,7 @@
 .dw-gallery-aantal { margin-left: 8px; color: #50575e; }
 .dw-snel { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
 .dw-snel__knop { display: flex; gap: 8px; align-items: center; padding: 12px; background: #0d1a13; color: #fff !important; text-decoration: none; border-radius: 3px; font-weight: 600; }
-.dw-snel__knop:hover { background: #d93a3a; }
+.dw-snel__knop:hover { background: #cc0605; }
 .dw-snel__knop .dashicons { color: #a6d86a; }
 .dw-handleiding { max-width: 860px; font-size: 15px; line-height: 1.6; }
 .dw-handleiding h2 { margin-top: 2em; }
