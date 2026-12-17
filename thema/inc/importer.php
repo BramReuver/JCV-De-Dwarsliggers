@@ -159,7 +159,10 @@ function dw_import_inhoud() {
 			continue;
 		}
 		$id = wp_insert_post( array( 'post_type' => 'magazine', 'post_status' => 'publish', 'post_title' => $m[0], 'post_excerpt' => $m[2] ) );
-		update_post_meta( $id, 'dw_pdf_url', home_url( $m[1] ) );
+		update_post_meta( $id, 'dw_pdf_url', 0 === strpos( $m[1], 'http' ) ? $m[1] : home_url( $m[1] ) );
+		if ( ! empty( $m[3] ) ) {
+			update_post_meta( $id, 'dw_jaar', $m[3] );
+		}
 		$n['magazine']++;
 	}
 

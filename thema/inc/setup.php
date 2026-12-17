@@ -68,11 +68,11 @@ function dw_standaard_menu() {
 		array( 'Over ons', '/over-ons/', array(
 			array( 'Over de vereniging', '/over-ons/' ),
 			array( 'Bestuur', '/bestuur/' ),
-			array( 'Magazine', '/magazine/' ),
 			array( 'Nieuws', '/nieuws/' ),
 		) ),
 		array( 'Feestkalender', '/agenda/' ),
 		array( "Foto's", '/fotoalbum/' ),
+		array( 'Boekje', '/magazine/' ), // Het carnavalsboekje (PDF's onder Magazines in het beheer).
 		array( 'Gouden Dwarsbalk', '/dwarsbalk/' ),
 		array( 'Sponsoren', '/sponsoren/' ),
 		array( 'Vrienden', '/vrienden-van-dwarsliggers/' ),

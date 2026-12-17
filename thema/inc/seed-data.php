@@ -81,6 +81,8 @@ return array(
 		'Autobedrijf Maathuis'                => array( 'autobedrijf-maathuis.png', 'https://www.automaathuis.nl/', false ),
 		'Burink Constructie Adviesbureau B.V.' => array( 'burink-constructie-adviesbureau.png', 'https://burinkconstructie.nl/', true ),
 		'Drost Letselschade'                  => array( 'drost-letselschade.png', 'https://www.drost.nl/', false ),
+		// Toegevoegd 17 december 2026: het witte logo uit de kop van rosler.com, daarom op een zwarte tegel.
+		'Rösler Benelux B.V.'                 => array( 'rosler-benelux.png', 'https://www.rosler.com/nl/', true ),
 	),
 
 	'vrienden' => array(
@@ -127,7 +129,10 @@ return array(
 	),
 
 	'magazines' => array(
-		array( 'Dwarsliggers-magazine', '/695', 'Download het Dwarsliggers-magazine!' ),
+		// Het boekje van carnaval 2026, zoals de oude site het aanbood (bijlage 695 in de mediabibliotheek).
+		// De oude link /695 gaf een 404; daarom hier het directe adres van de PDF op de eigen server.
+		// array( titel, link, samenvatting, jaar )
+		array( 'Dwarsliggers presents Tropisch carnaval', 'https://jcvdedwarsliggers.nl/wp-content/uploads/2026/01/Dwarsliggers-presents-Tropisch-carnaval.pdf', 'Download het Dwarsliggers-magazine!', '2026' ),
 	),
 
 	// Fotoalbums zoals op /fotoalbum/ (NextGEN-nummer, titel, datum zoals getoond, aantal foto's op de oude site

@@ -177,7 +177,7 @@ main:focus { outline: none; box-shadow: none; }
 	.is-menu-open .nav__lijst > li { opacity: 1; transform: none; }
 	.is-menu-open .nav__lijst > li:nth-child(2) { transition-delay: .04s; } .is-menu-open .nav__lijst > li:nth-child(3) { transition-delay: .08s; }
 	.is-menu-open .nav__lijst > li:nth-child(4) { transition-delay: .12s; } .is-menu-open .nav__lijst > li:nth-child(5) { transition-delay: .16s; }
-	.is-menu-open .nav__lijst > li:nth-child(6) { transition-delay: .2s; } .is-menu-open .nav__lijst > li:nth-child(7) { transition-delay: .24s; }
+	.is-menu-open .nav__lijst > li:nth-child(6) { transition-delay: .2s; } .is-menu-open .nav__lijst > li:nth-child(7) { transition-delay: .24s; } .is-menu-open .nav__lijst > li:nth-child(8) { transition-delay: .28s; }
 	.nav__mobielvoet { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; margin-top: 30px; }
 	.nav__insta { display: inline-flex; gap: 8px; align-items: center; color: #fff; font-weight: 700; text-decoration: none; }
 	.is-menu-open .kop__menuknop-open { display: none; }
@@ -865,3 +865,12 @@ a.opening__tegel:hover .opening__label { background: var(--rood); }
 	.opening__tegel--4, .opening__tegel--5, .opening__tegel--6 { display: none; }
 }
 @media print { .opening { display: none; } }
+
+/* ===== v2.7: menukopje "Boekje" ===== */
+/* Met acht kopjes blijft elk kopje op één regel: in de smalste desktopbreedte iets minder ruimte ertussen. */
+.nav__lijst > li > a { white-space: nowrap; }
+@media (min-width: 1141px) and (max-width: 1320px) {
+	.nav__lijst a { padding-left: 9px; padding-right: 9px; }
+	.nav__lijst > li > a::after { left: 7px; right: 7px; }
+	.kop__balk { gap: 14px; }
+}

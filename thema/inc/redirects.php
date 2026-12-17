@@ -28,6 +28,11 @@ add_action( 'init', function () {
 			exit;
 		}
 	}
+	// /695: de oude knop "Download het Dwarsliggers magazine!" -> het overzicht van de boekjes.
+	if ( preg_match( '#^' . preg_quote( untrailingslashit( (string) wp_parse_url( home_url( '/' ), PHP_URL_PATH ) ), '#' ) . '/695/?(\?|$)#', $uri ) ) {
+		wp_safe_redirect( get_post_type_archive_link( 'magazine' ), 301 );
+		exit;
+	}
 	// /fotoalbum/?album=all (oud overzicht) -> nieuw overzicht.
 	if ( isset( $_GET['album'] ) && ! $gid && preg_match( '#/fotoalbum/?(\?|$)#', $uri ) ) { // phpcs:ignore
 		wp_safe_redirect( get_post_type_archive_link( 'album' ), 301 );
@@ -46,11 +51,11 @@ function dw_url_overzicht() {
 		array( '/sponsoren/', '/sponsoren/', 'Zelfde adres, nieuw ontwerp' ),
 		array( '/contact/', '/contact/', 'Zelfde adres, nieuw ontwerp + formulier' ),
 		array( '/vrienden-van-dwarsliggers/', '/vrienden-van-dwarsliggers/', 'Zelfde adres, nieuw ontwerp + formulier' ),
-		array( '/695', '/695', 'Oude magazinelink blijft bestaan; ook bereikbaar via /magazine/' ),
+		array( '/695', '/magazine/', 'Oude magazinelink (gaf op de oude site een 404): 301-doorverwijzing naar het overzicht van de boekjes' ),
 		array( '(extern) app.clubcollect.com/ma/…', 'ongewijzigd', 'Ledenportaal ClubCollect' ),
 		array( '—', '/over-ons/', 'Nieuw' ),
 		array( '—', '/agenda/', 'Nieuw: feestkalender' ),
-		array( '—', '/magazine/', 'Nieuw: magazine-archief' ),
+		array( '—', '/magazine/', 'Nieuw: overzicht van de boekjes (menukopje "Boekje")' ),
 		array( '—', '/nieuws/', 'Nieuw: nieuws (alleen als er berichten zijn)' ),
 		array( '—', '/privacyverklaring/', 'Nieuw' ),
 	);
