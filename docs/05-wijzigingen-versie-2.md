@@ -1,5 +1,19 @@
 # Wijzigingen in versie 2.0 tot en met 2.7
 
+## Versie 2.7.2 · 17 december 2026: sponsorlijst aangevuld
+
+- Het bestuur deelde de spreadsheet met het tabblad "Sponsorlijst voor website" (66 bedrijven).
+- 40 bedrijven stonden al op de site, soms onder een iets andere naam. Bijvoorbeeld: "Bijen" is ABTB Bijen, "Avia de Witte Beer" is Tankstation De Witte Beer en "Erve Groothuijs" is Bed & Breakfast Erve Grootenhuys.
+- 26 bedrijven zijn toegevoegd: AJV Logistiek, Boomkamp Kaas, Boomkamp Veehandel, Boomkwekerij Legtenberg, De Monnik Dranken, DJ Sepp, Eureka, Jari Hellegers, JL Machinebouw, LanKo Timmerwerken, Leusink Aardappelen, Lubbers Kweekerij, MG Agri, Nobbenhuis Bestrating, Outdoor ChallengePark, P-tax, Plee-Mobiel, Raymond Oude Hesselink, Salon Marielle, SD Verhuur, Smokerij, Strikker Automobielen, Studio Todos, TDC Auto Parts, VZ Timmerwerken en Zwiep Installatie.
+- De namen zijn overgenomen zoals ze in de lijst staan. Alleen de hoofdletters zijn gelijkgetrokken (bijvoorbeeld "Zwiep installatie" werd "Zwiep Installatie").
+- Er zijn nu 75 sponsoren, alfabetisch. Er is niemand weggehaald.
+- Negen sponsoren van de oude site staan niet in de nieuwe lijst. Die zijn blijven staan tot het bestuur laat weten of ze eraf moeten (zie document 04).
+
+Themaversie: 2.7.2.
+
+---
+
+
 ## Versie 2.7.1 · 17 december 2026: officiële clubkleur
 
 - Het bestuur gaf de officiële kleurcode van de Dwarsliggers door: **#CC0605**. Het rood van de site was #D93A3A, een lichtere, wat zachtere tint.

@@ -30,6 +30,9 @@ Wil je de toegang weer intrekken? Verwijder het domein dan bij **Instellingen â†
 
 ## 3. Graag controleren of beslissen
 
+- **Sponsoren die niet in de nieuwe sponsorlijst staan** (versie 2.7.2). Deze negen staan op de oude site en nog steeds op de nieuwe, maar niet in de "Sponsorlijst voor website": Atlas Promo, Haring o/g Brugger, Huis op Kavel, IVI Bouw, Ostaris Gardens, Schep B.V., Stoker Schilderwerken, T. Morssink Schilderwerken en Toilet Service Twente B.V. Moeten ze eraf? Dat kan in het beheer: Sponsoren > naam > Prullenbak. Is "Plee-Mobiel" (nieuw in de lijst) hetzelfde bedrijf als Toilet Service Twente? Dan kan een van de twee weg.
+- **Spelling in de sponsorlijst.** Graag even nakijken: "Lubbers Kweekerij" (of Kwekerij?), "LanKo Timmerwerken" (in openbare stukken van de gemeente heet het LanKo Timmerfabriek) en "Huiskes Notaraat Enschede" (van de oude site; bedoeld is waarschijnlijk Notariaat).
+
 - **De nieuwe teksten en het liggende boompje** (document 08) zijn voorstellen. Akkoord, aanpassen of weglaten?
 - **Albumcover "Hades 2015".** Op de cover van dit album (gekozen op de huidige site) is op de achtergrond een muurschildering met een vlag van de Amerikaanse Confederatie te zien. Advies: kies in NextGEN een andere foto als cover voordat het archief prominenter wordt. In de preview staat de huidige cover, omdat ik niets aan de inhoud wilde veranderen.
 - **Bestuur.** De namen en functies heb ik overgenomen van /bestuur/ (zie document 04 van versie 1.0). Klopt dit nog?
